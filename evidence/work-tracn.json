@@ -1,0 +1,228 @@
+{
+  "nav": {
+    "url": "https://work.trae.cn/",
+    "status": 200,
+    "finalUrl": "https://work.trae.cn/"
+  },
+  "logs": [
+    {
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 401 ()"
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 401 ()"
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 401 ()"
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 401 ()"
+    }
+  ],
+  "errs": [
+    "Error: Uncaught (in promise) Error: Remote installed plugin list is incomplete"
+  ],
+  "fails": [
+    {
+      "url": "https://icube-api.bytedance.net/trae/ping",
+      "err": "net::ERR_ABORTED"
+    }
+  ],
+  "resps": [
+    {
+      "url": "https://work.trae.cn/",
+      "status": 200,
+      "type": "document"
+    },
+    {
+      "url": "https://starling.zijieapi.com/check_and_get_text/b6cbdbd05b0a11f1aa88adcf24691eff/normal/trae-work?lang=zh,zh",
+      "status": 200,
+      "type": "xhr"
+    },
+    {
+      "url": "https://work.trae.cn/ttwid/check/",
+      "status": 200,
+      "type": "xhr"
+    },
+    {
+      "url": "https://api.trae.cn/cloudide/api/v3/trae/GetUserInfo",
+      "status": 401,
+      "type": "fetch"
+    },
+    {
+      "url": "https://api.trae.cn/cloudide/api/v3/common/GetUserToken",
+      "status": 401,
+      "type": "fetch"
+    },
+    {
+      "url": "https://api.trae.cn/cloudide/api/v3/trae/CheckLogin",
+      "status": 200,
+      "type": "fetch"
+    },
+    {
+      "url": "https://work.trae.cn/ttwid/register/",
+      "status": 200,
+      "type": "xhr"
+    },
+    {
+      "url": "https://mcs.zijieapi.com/webid?aid=932203&sdk_version=5.3.7&device_platform=web",
+      "status": 200,
+      "type": "xhr"
+    },
+    {
+      "url": "https://abtestvm.bytedance.com/service/2/abtest_config/",
+      "status": 200,
+      "type": "xhr"
+    },
+    {
+      "url": "https://mcs.zijieapi.com/list?aid=932203&sdk_version=5.3.7&device_platform=web",
+      "status": 200,
+      "type": "xhr"
+    },
+    {
+      "url": "https://abtestvm.bytedance.com/service/2/abtest_config/",
+      "status": 200,
+      "type": "xhr"
+    },
+    {
+      "url": "https://mon.zijieapi.com/monitor_web/settings/browser-settings?bid=solo_web&store=1",
+      "status": 200,
+      "type": "xhr"
+    },
+    {
+      "url": "https://api.trae.cn/cloudide/api/v3/trae/GetLoginGuidanceForBytedance",
+      "status": 200,
+      "type": "fetch"
+    },
+    {
+      "url": "https://api.trae.cn/cloudide/api/v3/trae/GetLoginGuidanceForBytedance",
+      "status": 200,
+      "type": "fetch"
+    },
+    {
+      "url": "https://api.trae.cn/icube/api/v1/native/version/trae/cn/latest",
+      "status": 200,
+      "type": "fetch"
+    },
+    {
+      "url": "https://api.trae.com.cn/icube/api/v1/notifications/count?platform=Web&language=zh-cn",
+      "status": 200,
+      "type": "fetch"
+    },
+    {
+      "url": "https://api.trae.cn/icube/api/v1/native/version/trae/cn/latest",
+      "status": 200,
+      "type": "fetch"
+    },
+    {
+      "url": "https://api.trae.cn/cloudide/api/v3/trae/GetThirdPartyToken",
+      "status": 401,
+      "type": "fetch"
+    },
+    {
+      "url": "https://api.trae.com.cn/extensions/api/-/plugin/registries?product_name=web&chat_mode=code&package_type=prod&client_version=1.0.0.767",
+      "status": 200,
+      "type": "fetch"
+    },
+    {
+      "url": "https://api.trae.com.cn/extensions/api/-/skill/categories?product_name=web&chat_mode=code&package_type=prod&client_version=1.0.0.767",
+      "status": 200,
+      "type": "fetch"
+    }
+  ],
+  "audit": {
+    "title": "TRAE - Ship Faster With TRAE（智能无限，协作无间）",
+    "url": "https://work.trae.cn/",
+    "textLength": 215,
+    "head": "新建任务\n插件市场\n自动化\n模板库\n我的产物\n任务列表\n暂无任务\n登录\n下载桌面端\n下载桌面端\nTrae 回答完成时接收通知\n开启\nBuild\nwith TRAE\n@ 添加上下文，/ 使用命令和技能\n\n\n\n\nAuto\n连接到 GitHub\n应用开发\n项目理解\n游戏创意\n工具脚本\n解锁更多功能\n登录后可上传文件和图片、应用主题、连接集成等更多功能。\n登录\n解锁更多功能\n登录后可上传文件和图片、应用主题、连接集成等更多功能。\n登录",
+    "counts": {
+      "pre": 0,
+      "code": 0,
+      "textarea": 2,
+      "buttons": 21
+    },
+    "buttons": [
+      {
+        "t": "新建任务",
+        "h": null
+      },
+      {
+        "t": "自动化",
+        "h": null
+      },
+      {
+        "t": "我的产物",
+        "h": null
+      },
+      {
+        "t": "任务列表",
+        "h": null
+      },
+      {
+        "t": "登录",
+        "h": null
+      },
+      {
+        "t": "下载桌面端",
+        "h": null
+      },
+      {
+        "t": "下载桌面端",
+        "h": null
+      },
+      {
+        "t": "开启",
+        "h": null
+      },
+      {
+        "t": "Auto",
+        "h": null
+      },
+      {
+        "t": "连接到 GitHub",
+        "h": null
+      },
+      {
+        "t": "登录",
+        "h": null
+      },
+      {
+        "t": "登录",
+        "h": null
+      }
+    ],
+    "keywords": [
+      [
+        "登录",
+        5
+      ],
+      [
+        "注册",
+        0
+      ],
+      [
+        "额度",
+        0
+      ],
+      [
+        "积分",
+        0
+      ],
+      [
+        "复制",
+        0
+      ],
+      [
+        "代码块",
+        0
+      ],
+      [
+        "任务",
+        3
+      ]
+    ]
+  }
+}

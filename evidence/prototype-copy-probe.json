@@ -1,0 +1,15 @@
+{
+  "probe": {
+    "probe": {
+      "calls": [
+        "### W49 核心经营周报结论（11/30–12/06）\n\n- **大盘判断**：增长中的局部质量预警，商业化与渗透双升，但 **任务完成成功率 87.1%（-1.8pp）** 触发质量红线。\n- **核心亮点**：有效周活 WAU **23.3 万（+8.4%）**、Agent 渗透率 **38.4%（+2.6pp，触发增长预警）**、付费转化率 **4.92%（+0.32pp）**。\n- **主因锁定**：分端下钻显示 **Mobile 端任务成功率 78.6%（-7.8pp）** 为唯一显著拖累，对应 12/03 社区反馈的入口加载失败与并发受限。\n\n```json\n{\n  \"week\": \"W49\",\n  \"wau_wan\": 23.3,\n  \"agent_penetration\": \"38.4%\",\n  \"task_success_rate\": \"87.1%\",\n  \"mobile_success_rate\": \"78.6%\"\n}\n```"
+      ],
+      "errors": [
+        "NotAllowedError: Failed to execute 'writeText' on 'Clipboard': Write permission denied."
+      ]
+    },
+    "toast": "已复制",
+    "focused": true
+  },
+  "clip": ""
+}

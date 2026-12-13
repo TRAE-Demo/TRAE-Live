@@ -1,0 +1,564 @@
+{
+  "capturedAt": "2026-12-13T19:07:38.411Z",
+  "chrome": "Chrome/157.0.8103.38",
+  "before": {
+    "title": "TRAE - Ship Faster With TRAE（智能无限，协作无间）",
+    "text": "新建任务\n插件市场\n自动化\n模板库\n我的产物\n任务列表\n暂无任务\n登录\n下载桌面端\n下载桌面端\nTrae 回答完成时接收通知\n开启\nBuild\nwith TRAE\n@ 添加上下文，/ 使用命令和技能\n\n\n\n\nAuto\n连接到 GitHub\n应用开发\n项目理解\n游戏创意\n工具脚本\n解锁更多功能\n登录后可上传文件和图片、应用主题、连接集成等更多功能。\n登录\n解锁更多功能\n登录后可上传文件和图片、应用主题、连接集成等更多功能。\n登录",
+    "textareas": 1
+  },
+  "typed": "请用 TypeScript 写一个 hello world 函数，并用代码块展示，便于验证复制按钮行为",
+  "after": {
+    "url": "https://accounts.doubao.com/authorize?theme=light&locale=zh-CN&template_id=7704906913376455930&scope=user_info&callback_info=user_type&redirect_uri=https%3A%2F%2Fwww.trae.cn%2Fsso-callback&client_key=tywuefgcuzyrgjf0&app_id=711126&state=eyJzZWFyY2giOiJyZXFfc291cmNlPTMmcmVkaXJlY3RfdXJsPWh0dHBzJTNBJTJGJTJGd29yay50cmFlLmNuJTJGJmxvZ2luX3BsYXRmb3JtPXNvbG9fd2ViJnRoZW1lPWxpZ2h0JnNvbG9fdGhlbWU9aWRlIiwibW9kZSI6ImF1dGhvcml6ZSIsIm5vbmNlIjoiMjM2YzVkNTQtYzUzZi00ZjdkLTg3NDEtYmYyZDc5M2RhODY0IiwiZXhwaXJlcyI6MTc5NzE4OTc1MDQzMH0&track_params=%7B%22req_source%22%3A3%2C%22login_channel%22%3A%22ide_platform%22%2C%22login_platform%22%3A%22solo_web%22%7D&extra_login_methods=%5B%7B%22name%22%3A%22%E4%BD%BF%E7%94%A8+TRAE+%E8%B4%A6%E5%8F%B7%E7%99%BB%E5%BD%95%22%2C%22url%22%3A%22https%3A%2F%2Fconsole.enterprise.trae.cn%2Flogin%22%7D%5D",
+    "bodyTextLength": 75,
+    "head": "登录豆包飞书账号\n以继续使用TRAE\n+86\n下一步\n已阅读并同意 用户协议、隐私政策、账号服务须知\n飞书一键登录\n打开 豆包/飞书 App 扫码登录",
+    "counts": {
+      "pre": 0,
+      "code": 0,
+      "copyButtons": 0,
+      "textareas": 0
+    },
+    "buttons": [
+      "下一步"
+    ],
+    "hasLogin": true,
+    "hasQuota": false
+  },
+  "logs": [
+    {
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 401 ()"
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 401 ()"
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 401 ()"
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 401 ()"
+    },
+    {
+      "type": "warn",
+      "text": "[]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader flag to opt in to lower security guarantees for trusted content."
+    },
+    {
+      "type": "log",
+      "text": "domain fallback service domain doubao.com "
+    },
+    {
+      "type": "info",
+      "text": "🌐 i18next is maintained with support from Locize — consider powering your project with managed localization (AI, CDN, integrations): https://locize.com 💙"
+    },
+    {
+      "type": "log",
+      "text": "stability_driver_step_first_frame_render JSHandle@object JSHandle@object"
+    },
+    {
+      "type": "log",
+      "text": "stability_driver_step_component_mount JSHandle@object JSHandle@object"
+    },
+    {
+      "type": "log",
+      "text": "stability_driver_enter_step JSHandle@object JSHandle@object"
+    }
+  ],
+  "errs": [
+    "Error: Uncaught (in promise) Error: Remote installed plugin list is incomplete"
+  ],
+  "fails": [
+    {
+      "url": "https://icube-api.bytedance.net/trae/ping",
+      "err": "net::ERR_ABORTED"
+    }
+  ],
+  "resps": [
+    {
+      "url": "https://work.trae.cn/",
+      "status": 200,
+      "type": "document",
+      "method": "GET"
+    },
+    {
+      "url": "https://work.trae.cn/ttwid/check/",
+      "status": 200,
+      "type": "xhr",
+      "method": "POST",
+      "body": "{\"status_code\":1002,\"message\":\"check not pass\",\"sub_status_code\":2001}"
+    },
+    {
+      "url": "https://starling.zijieapi.com/check_and_get_text/b6cbdbd05b0a11f1aa88adcf24691eff/normal/trae-work?lang=zh,zh",
+      "status": 200,
+      "type": "xhr",
+      "method": "GET",
+      "body": "{\"message\":{\"Data\":{\"'trae-chat-core.message-selection.share-content-audit-failed\":\"分享内容未通过审核，请调整分享内容重试。\",\"Back to Project List\":\"返回项目列表\",\"Change Avatar\":\"更改头像\",\"Default Env\":\"默认环境\",\"File Management\":\"文件管理\",\"FollowSystem\":\"跟随系统\",\"From Trae\":\"由 TRAE 提供信息\",\"HistoryList.renameFailed\":\"重命名失败，请重试\",\"JSON Preview\":\"JSON 预览\",\"Use\":\"使用\",\"a.test\":\"a.test\",\"account-mismatch-modal.button.continue\":\"继续使用本账号\",\"account-mismatch-modal.button.switch\":\"切换为 {traeIDE}的账号\",\"account-mismatch-modal.description\":\"您当前在 {traeIDE} 使用账号：{ideAccount}，在本页面使用账号：{webAccount}。为确保功能正常使用，请切换为同一账号。\",\"account-mismatch-modal.description.part1\":\"您当前在 {source} 中以\",\"account-mismatch-modal.description.part2\":\" 登录，但网站使用的是另一个账号：\",\"account-mismatch-modal.description.part3\":\"。为了无缝使用所有功能，请切换登录以匹配 IDE 账号。\",\"account-mismatch-modal.title\":\"账号不匹配\",\"activity.workDesktopDownload.button\":\"下载桌面端\",\"activity.workDesktopDownload.popoverMessage\":\"体验更强大的本地文件管理，释放更多可能；\",\"activity.workDesktopDownload.popoverRewardPrefix\":\"下载并成功登陆，奖励\",\"activity.workDesktopDownload.popoverRewardSuffix\":\"积分。\",\"activity.workDesktopDownload.popoverTitle\":\"在桌面端使用 Trae\",\"activity.workDesktopDownload.rewardShort\":\"+{credits}\",\"addComment\":\"添加评论\",\"agent_extension_last_update_time\":\"更新于 {updateTime}\",\"ai.commercial_remind.content\":\"您的用量即将使用完毕，为保证后续使用体验，建议及时获取更多可用额度。\",\"ai.commercial_remind.title\":\"余量提醒\",\"ai.configModel.access.tooltip.0\":\"仅 Pro、Pro+、Ultra 用户可用。\",\"ai.configModel.access.tooltip.1\":\"升级方案\",\"ai.configModel.beta.tag\":\"Beta\",\"ai.configModel.beta.tooltip.0"
+    },
+    {
+      "url": "https://work.trae.cn/ttwid/register/",
+      "status": 200,
+      "type": "xhr",
+      "method": "POST",
+      "body": "{\"sub_status_code\":2003,\"status_code\":0,\"message\":\"register success\"}"
+    },
+    {
+      "url": "https://api.trae.cn/cloudide/api/v3/common/GetUserToken",
+      "status": 401,
+      "type": "fetch",
+      "method": "POST",
+      "body": "{\"ResponseMetadata\":{\"Action\":\"\",\"Error\":{\"Code\":\"20101\",\"Data\":{},\"Message\":\"Token 无效：{__Message.error}.\",\"StandardCode\":\"040012\"},\"OID\":null,\"Region\":\"\",\"RequestId\":\"\",\"Service\":\"\",\"Source\":\"\",\"TraceID\":\"00000000000000000000000000000000\",\"Version\":\"\",\"WID\":null}}"
+    },
+    {
+      "url": "https://api.trae.cn/cloudide/api/v3/trae/CheckLogin",
+      "status": 200,
+      "type": "fetch",
+      "method": "POST",
+      "body": "{\"ResponseMetadata\":{\"Action\":\"\",\"OID\":\"0\",\"Region\":\"\",\"RequestId\":\"\",\"Service\":\"\",\"Source\":\"\",\"TraceID\":\"00000000000000000000000000000000\",\"Version\":\"\",\"WID\":\"0\"},\"Result\":{\"AIHost\":\"\",\"AIPayHost\":\"\",\"AIRegion\":\"\",\"ExpiredAt\":0,\"Host\":\"\",\"IsLogin\":false,\"MigrateToSG\":false,\"NickNameEditStatus\":\"\",\"PasswordChanged\":false,\"Region\":\"\",\"UserID\":\"\"}}"
+    },
+    {
+      "url": "https://api.trae.cn/cloudide/api/v3/trae/GetUserInfo",
+      "status": 401,
+      "type": "fetch",
+      "method": "POST",
+      "body": "{\"ResponseMetadata\":{\"Action\":\"\",\"Error\":{\"Code\":\"20310\",\"Data\":{},\"Message\":\"The user is not logged in,\",\"StandardCode\":\"040203\"},\"OID\":null,\"Region\":\"\",\"RequestId\":\"\",\"Service\":\"\",\"Source\":\"\",\"TraceID\":\"00000000000000000000000000000000\",\"Version\":\"\",\"WID\":null}}"
+    },
+    {
+      "url": "https://mcs.zijieapi.com/webid?aid=932203&sdk_version=5.3.7&device_platform=web",
+      "status": 200,
+      "type": "xhr",
+      "method": "POST",
+      "body": "{\"e\":0,\"web_id\":\"7718867241526658595\"}"
+    },
+    {
+      "url": "https://mon.zijieapi.com/monitor_web/settings/browser-settings?bid=solo_web&store=1",
+      "status": 200,
+      "type": "xhr",
+      "method": "GET",
+      "body": "{\"data\":{\"sample\":{\"sample_rate\":1,\"include_users\":[],\"sample_granularity\":\"session\",\"rules\":[{\"name\":\"js_error\",\"enable\":true,\"sample_rate\":1,\"conditional_sample_rules\":[{\"sample_rate\":0,\"filter\":{\"type\":\"and\",\"children\":[{\"type\":\"rule\",\"field\":\"payload.error.message\",\"op\":\"eq\",\"groupKey\":\"\",\"values\":[\"ResizeObserver loop completed with undelivered notifications.\"]}]}},{\"sample_rate\":0,\"filter\":{\"type\":\"and\",\"children\":[{\"type\":\"rule\",\"field\":\"payload.error.message\",\"op\":\"eq\",\"groupKey\":\"\",\"values\":[\"Cannot read properties of undefined (reading 'removeListener')\"]},{\"type\":\"rule\",\"field\":\"payload.error.name\",\"op\":\"eq\",\"groupKey\":\"\",\"values\":[\"TypeError\"]}]}}]},{\"name\":\"http\",\"enable\":true,\"sample_rate\":1,\"conditional_sample_rules\":[]},{\"name\":\"performance\",\"enable\":true,\"sample_rate\":1,\"conditional_sample_rules\":[]},{\"name\":\"resource_error\",\"enable\":true,\"sample_rate\":1,\"conditional_sample_rules\":[]},{\"name\":\"resource\",\"enable\":true,\"sample_rate\":0.1,\"conditional_sample_rules\":[]},{\"name\":\"custom\",\"enable\":true,\"sample_rate\":1,\"conditional_sample_rules\":[]},{\"name\":\"performance_timing\",\"enable\":true,\"sample_rate\":1,\"conditional_sample_rules\":[]},{\"name\":\"performance_longtask\",\"enable\":true,\"sample_rate\":0.01,\"conditional_sample_rules\":[]},{\"name\":\"pageview\",\"enable\":true,\"sample_rate\":1,\"conditional_sample_rules\":[]},{\"name\":\"action\",\"enable\":true,\"sample_rate\":0.01,\"conditional_sample_rules\":[]},{\"name\":\"blank_screen\",\"enable\":true,\"sample_rate\":1,\"conditional_sample_rules\""
+    },
+    {
+      "url": "https://abtestvm.bytedance.com/service/2/abtest_config/",
+      "status": 200,
+      "type": "xhr",
+      "method": "POST",
+      "body": "{\"data\":{\"artifact_report\":{\"val\":{\"enable\":true},\"vid\":\"17807030\"},\"cashier_retain\":{\"val\":true,\"vid\":\"92445595\"},\"enterprise_doubao_channel\":{\"val\":false,\"vid\":\"19111107\"},\"fork_chat\":{\"val\":{\"enable\":false,\"enable_create_from_message\":true,\"enable_create_from_session\":true,\"enable_v2\":true},\"vid\":\"92399485\"},\"homepage_navigate_web\":{\"val\":true,\"vid\":\"19112182\"},\"homepage_product_demo\":{\"val\":true,\"vid\":\"19111638\"},\"homepage_ssr\":{\"val\":true,\"vid\":\"19212279\"},\"homepage_version\":{\"val\":\"v1\",\"vid\":\"92607115\"},\"past_chats\":{\"val\":{\"enable\":true,\"enable_export\":true,\"enable_reference\":true,\"enable_solo_export\":true},\"vid\":\"92343922\"},\"switchLSPAndCuePopup\":{\"val\":true,\"vid\":\"92117521\"},\"trae_insights_skill\":{\"val\":{\"defaultInUse\":false,\"enable\":false},\"vid\":\"92099605\"},\"website_signup_survey\":{\"val\":false,\"vid\":\"18980929\"}},\"message\":\"success\"}"
+    },
+    {
+      "url": "https://mcs.zijieapi.com/list?aid=932203&sdk_version=5.3.7&device_platform=web",
+      "status": 200,
+      "type": "xhr",
+      "method": "POST",
+      "body": "{\"e\":0,\"sc\":1,\"tc\":1,\"web_sdk_control\":{\"block_event\":[],\"log_settings_update_time\":0}}"
+    },
+    {
+      "url": "https://abtestvm.bytedance.com/service/2/abtest_config/",
+      "status": 200,
+      "type": "xhr",
+      "method": "POST",
+      "body": "{\"data\":{\"artifact_report\":{\"val\":{\"enable\":true},\"vid\":\"17807030\"},\"cashier_retain\":{\"val\":true,\"vid\":\"92445595\"},\"enterprise_doubao_channel\":{\"val\":false,\"vid\":\"19111107\"},\"fork_chat\":{\"val\":{\"enable\":false,\"enable_create_from_message\":true,\"enable_create_from_session\":true,\"enable_v2\":true},\"vid\":\"92399485\"},\"homepage_navigate_web\":{\"val\":true,\"vid\":\"19112182\"},\"homepage_product_demo\":{\"val\":true,\"vid\":\"19111638\"},\"homepage_ssr\":{\"val\":true,\"vid\":\"19212279\"},\"homepage_version\":{\"val\":\"v1\",\"vid\":\"92607115\"},\"past_chats\":{\"val\":{\"enable\":true,\"enable_export\":true,\"enable_reference\":true,\"enable_solo_export\":true},\"vid\":\"92343922\"},\"switchLSPAndCuePopup\":{\"val\":true,\"vid\":\"92117521\"},\"trae_insights_skill\":{\"val\":{\"defaultInUse\":false,\"enable\":false},\"vid\":\"92099605\"},\"website_signup_survey\":{\"val\":false,\"vid\":\"18980929\"}},\"message\":\"success\"}"
+    },
+    {
+      "url": "https://api.trae.cn/icube/api/v1/native/version/trae/cn/latest",
+      "status": 200,
+      "type": "fetch",
+      "method": "GET",
+      "body": "{\"success\":true,\"status\":\"success\",\"message\":\"\",\"data\":{\"manifest\":{\"win32\":{\"download\":[{\"region\":\"cn\",\"x64\":\"https://lf-cdn.trae.com.cn/obj/trae-com-cn/pkg/app/releases/stable/2.3.116726/win32/TRAE_CN-Setup-x64.exe\"},{\"region\":\"sg\",\"x64\":\"https://lf-cdn.trae.ai/obj/trae-ai-sg/pkg/app/releases/stable/2.3.116726/win32/TRAE_CN-Setup-x64.exe\"},{\"region\":\"va\",\"x64\":\"https://lf-cdn.trae.ai/obj/trae-ai-us/pkg/app/releases/stable/2.3.116726/win32/TRAE_CN-Setup-x64.exe\"},{\"region\":\"usttp\"}],\"versions\":[{\"region\":\"cn\",\"arch\":\"x64\",\"url\":\"https://lf-cdn.trae.com.cn/obj/trae-com-cn/pkg/app/releases/stable/2.3.116726/win32/TRAE_CN-Setup-x64.exe\",\"version\":\"3.4.33\"},{\"region\":\"sg\",\"arch\":\"x64\",\"url\":\"https://lf-cdn.trae.ai/obj/trae-ai-sg/pkg/app/releases/stable/2.3.116726/win32/TRAE_CN-Setup-x64.exe\",\"version\":\"3.4.33\"},{\"region\":\"va\",\"arch\":\"x64\",\"url\":\"https://lf-cdn.trae.ai/obj/trae-ai-us/pkg/app/releases/stable/2.3.116726/win32/TRAE_CN-Setup-x64.exe\",\"version\":\"3.4.33\"}]},\"darwin\":{\"download\":[{\"region\":\"cn\",\"apple\":\"https://lf-cdn.trae.com.cn/obj/trae-com-cn/pkg/app/releases/stable/2.3.116726/darwin/TRAE_CN-darwin-arm64.dmg\",\"intel\":\"https://lf-cdn.trae.com.cn/obj/trae-com-cn/pkg/app/releases/stable/2.3.116726/darwin/TRAE_CN-darwin-x64.dmg\"},{\"region\":\"sg\",\"apple\":\"https://lf-cdn.trae.ai/obj/trae-ai-sg/pkg/app/releases/stable/2.3.116726/darwin/TRAE_CN-darwin-arm64.dmg\",\"intel\":\"https://lf-cdn.trae.ai/obj/trae-ai-sg/pkg/app/releases/stable/2.3.116726/darwin/TRAE_CN-darwin-x64.dmg\"},{"
+    },
+    {
+      "url": "https://api.trae.cn/cloudide/api/v3/trae/GetLoginGuidanceForBytedance",
+      "status": 200,
+      "type": "fetch",
+      "method": "POST",
+      "body": "{\"ResponseMetadata\":{\"Action\":\"\",\"OID\":null,\"Region\":\"\",\"RequestId\":\"\",\"Service\":\"\",\"Source\":\"\",\"TraceID\":\"00000000000000000000000000000000\",\"Version\":\"\",\"WID\":null},\"Result\":{\"ClientIP\":\"115.190.92.241\",\"CountryCode\":\"CN\",\"IsEU\":false,\"Region\":\"CN\"}}"
+    },
+    {
+      "url": "https://api.trae.cn/icube/api/v1/native/version/trae/cn/latest",
+      "status": 200,
+      "type": "fetch",
+      "method": "GET",
+      "body": "{\"success\":true,\"status\":\"success\",\"message\":\"\",\"data\":{\"manifest\":{\"win32\":{\"download\":[{\"region\":\"cn\",\"x64\":\"https://lf-cdn.trae.com.cn/obj/trae-com-cn/pkg/app/releases/stable/2.3.116726/win32/TRAE_CN-Setup-x64.exe\"},{\"region\":\"sg\",\"x64\":\"https://lf-cdn.trae.ai/obj/trae-ai-sg/pkg/app/releases/stable/2.3.116726/win32/TRAE_CN-Setup-x64.exe\"},{\"region\":\"va\",\"x64\":\"https://lf-cdn.trae.ai/obj/trae-ai-us/pkg/app/releases/stable/2.3.116726/win32/TRAE_CN-Setup-x64.exe\"},{\"region\":\"usttp\"}],\"versions\":[{\"region\":\"cn\",\"arch\":\"x64\",\"url\":\"https://lf-cdn.trae.com.cn/obj/trae-com-cn/pkg/app/releases/stable/2.3.116726/win32/TRAE_CN-Setup-x64.exe\",\"version\":\"3.4.33\"},{\"region\":\"sg\",\"arch\":\"x64\",\"url\":\"https://lf-cdn.trae.ai/obj/trae-ai-sg/pkg/app/releases/stable/2.3.116726/win32/TRAE_CN-Setup-x64.exe\",\"version\":\"3.4.33\"},{\"region\":\"va\",\"arch\":\"x64\",\"url\":\"https://lf-cdn.trae.ai/obj/trae-ai-us/pkg/app/releases/stable/2.3.116726/win32/TRAE_CN-Setup-x64.exe\",\"version\":\"3.4.33\"}]},\"darwin\":{\"download\":[{\"region\":\"cn\",\"apple\":\"https://lf-cdn.trae.com.cn/obj/trae-com-cn/pkg/app/releases/stable/2.3.116726/darwin/TRAE_CN-darwin-arm64.dmg\",\"intel\":\"https://lf-cdn.trae.com.cn/obj/trae-com-cn/pkg/app/releases/stable/2.3.116726/darwin/TRAE_CN-darwin-x64.dmg\"},{\"region\":\"sg\",\"apple\":\"https://lf-cdn.trae.ai/obj/trae-ai-sg/pkg/app/releases/stable/2.3.116726/darwin/TRAE_CN-darwin-arm64.dmg\",\"intel\":\"https://lf-cdn.trae.ai/obj/trae-ai-sg/pkg/app/releases/stable/2.3.116726/darwin/TRAE_CN-darwin-x64.dmg\"},{"
+    },
+    {
+      "url": "https://api.trae.com.cn/icube/api/v1/notifications/count?platform=Web&language=zh-cn",
+      "status": 200,
+      "type": "fetch",
+      "method": "GET",
+      "body": "{\"success\":false,\"message\":\"You have no permission to access this resource\",\"logId\":\"202612140307253FCB6AA90C265FB99205\"}"
+    },
+    {
+      "url": "https://api.trae.cn/cloudide/api/v3/trae/GetLoginGuidanceForBytedance",
+      "status": 200,
+      "type": "fetch",
+      "method": "POST",
+      "body": "{\"ResponseMetadata\":{\"Action\":\"\",\"OID\":null,\"Region\":\"\",\"RequestId\":\"\",\"Service\":\"\",\"Source\":\"\",\"TraceID\":\"00000000000000000000000000000000\",\"Version\":\"\",\"WID\":null},\"Result\":{\"ClientIP\":\"115.190.92.241\",\"CountryCode\":\"CN\",\"IsEU\":false,\"Region\":\"CN\"}}"
+    },
+    {
+      "url": "https://api.trae.com.cn/extensions/api/-/skill/categories?product_name=web&chat_mode=code&package_type=prod&client_version=1.0.0.767",
+      "status": 200,
+      "type": "fetch",
+      "method": "GET",
+      "body": "{\"data\":{\"categories\":[{\"registry\":\"trae-remote-official\",\"category_key\":\"development_tools\",\"display_name\":\"开发工具\",\"i18n\":{\"en\":\"Developer Tools\",\"ja\":\"開発ツール\",\"zh-cn\":\"开发工具\"},\"weight\":600,\"status\":\"ACTIVE\"},{\"registry\":\"trae-remote-official\",\"category_key\":\"ui_design\",\"display_name\":\"界面设计\",\"i18n\":{\"en\":\"UI Design\",\"ja\":\"UIデザイン\",\"zh-cn\":\"界面设计\"},\"weight\":400,\"status\":\"ACTIVE\"},{\"registry\":\"trae-remote-official\",\"category_key\":\"content_creation\",\"display_name\":\"内容创作\",\"i18n\":{\"en\":\"Content Creation\",\"ja\":\"コンテンツ制作\",\"zh-cn\":\"内容创作\"},\"weight\":300,\"status\":\"ACTIVE\"},{\"registry\":\"trae-remote-official\",\"category_key\":\"productivity\",\"display_name\":\"效率提升\",\"i18n\":{\"en\":\"Productivity\",\"ja\":\"生産性向上\",\"zh-cn\":\"效率提升\"},\"weight\":200,\"status\":\"ACTIVE\"},{\"registry\":\"trae-remote-official\",\"category_key\":\"data_analytics\",\"display_name\":\"数据分析\",\"i18n\":{\"en\":\"Data Analysis\",\"ja\":\"データ分析\",\"zh-cn\":\"数据分析\"},\"weight\":90,\"status\":\"ACTIVE\"}]},\"success\":\"true\"}\n"
+    },
+    {
+      "url": "https://api.trae.cn/cloudide/api/v3/trae/GetThirdPartyToken",
+      "status": 401,
+      "type": "fetch",
+      "method": "POST",
+      "body": "{\"ResponseMetadata\":{\"Action\":\"\",\"Error\":{\"Code\":\"20310\",\"Data\":{},\"Message\":\"The user is not logged in,\",\"StandardCode\":\"040203\"},\"OID\":null,\"Region\":\"\",\"RequestId\":\"\",\"Service\":\"\",\"Source\":\"\",\"TraceID\":\"00000000000000000000000000000000\",\"Version\":\"\",\"WID\":null}}"
+    },
+    {
+      "url": "https://mcs.zijieapi.com/list?aid=932203&sdk_version=5.3.7&device_platform=web",
+      "status": 200,
+      "type": "xhr",
+      "method": "POST",
+      "body": "{\"e\":0,\"sc\":5,\"tc\":5,\"web_sdk_control\":{\"block_event\":[],\"log_settings_update_time\":0}}"
+    },
+    {
+      "url": "https://api.trae.com.cn/extensions/api/-/skill/list-v3?page_size=100&product_name=web&chat_mode=code&package_type=prod&client_version=1.0.0.767",
+      "status": 200,
+      "type": "fetch",
+      "method": "GET",
+      "body": "{\"success\":\"true\",\"data\":{\"skills\":[{\"recommended_queries\":[{\"id\":\"architecture\",\"query\":\"Draw a system architecture diagram for this project.\",\"i18n\":{\"en\":\"Draw a system architecture diagram for this project.\",\"ja\":\"このプロジェクトのシステム構成図を作って。\",\"zh-cn\":\"帮我画一张这个项目的系统架构图\"}},{\"id\":\"expense-flow\",\"query\":\"Turn the expense approval process into an interactive diagram.\",\"i18n\":{\"en\":\"Turn the expense approval process into an interactive diagram.\",\"ja\":\"経費精算の承認フローを操作できる図にして。\",\"zh-cn\":\"把这份报销审批流程做成可交互的图\"}},{\"id\":\"release-plan\",\"query\":\"Make a one-page visual explainer for the release plan.\",\"i18n\":{\"en\":\"Make a one-page visual explainer for the release plan.\",\"ja\":\"リリース計画を図入りで1ページにまとめて。\",\"zh-cn\":\"把这次发布计划整理成一页图文说明\"}}],\"skill_id\":\"archify\",\"name\":\"archify\",\"display_name\":\"Archify\",\"description\":\"Create validated architecture, workflow, sequence, data-flow, lifecycle/state, ERD, class, tree, timeline, and waterfall diagrams as explorable standalone HTML with dark/light themes, motion and image/SVG/WebM export. Accept requirements or Mermaid; inspect repository evidence for code-backed diagrams. Use when visualizing systems, API calls, pipelines, schemas, histories, timings, or everyday steps, parts, relationships and states. Also turn an answer into a one-page explainer, with the conclusion first, structured panels, native diagrams and charts, when the user asks for a page, an explainer or an answer to share (做成一页, 用页面讲), or proactively when the user's rules opt in with an [archify explainer"
+    },
+    {
+      "url": "https://api.trae.com.cn/extensions/api/-/plugin/registries?product_name=web&chat_mode=code&package_type=prod&client_version=1.0.0.767",
+      "status": 200,
+      "type": "fetch",
+      "method": "GET",
+      "body": "{\"data\":{\"registries\":[{\"id\":\"trae-remote-official\",\"registry\":\"trae-remote-official\",\"display_name\":\"TRAE Work 官方市场\",\"description\":\"\"}]},\"success\":\"true\"}\n"
+    },
+    {
+      "url": "https://work.trae.cn/api/remote/v1/plugins?product_name=web&chat_mode=code&package_type=prod&client_version=1.0.0.767&plugin_resolution=true&page_size=100",
+      "status": 401,
+      "type": "fetch",
+      "method": "GET",
+      "body": "{\"code\":401,\"message\":\"authentication required\"}"
+    },
+    {
+      "url": "https://api.trae.com.cn/extensions/api/-/skill/list-v3?page_size=100&page_token=eyJ2IjoxLCJvZmZzZXQiOjEwMCwiZmlsdGVyX2hhc2giOiIyYTEzMjZiNDBjYjY1MjFlZmRmMjA1NTU1OGVhNjMzMWY3OWNmZTc0YzA4YzRlOGMzODU2YTFkMDZlMjA4MzFiIn0&product_name=web&chat_mode=code&package_type=prod&client_version=1.0.0.767",
+      "status": 200,
+      "type": "fetch",
+      "method": "GET",
+      "body": "{\"success\":\"true\",\"data\":{\"skills\":[{\"recommended_queries\":[{\"id\":\"wrap-query-api\",\"query\":\"Expose the existing query API as an MCP tool.\",\"i18n\":{\"en\":\"Expose the existing query API as an MCP tool.\",\"ja\":\"既存の検索APIをMCPツールとして使えるようにして。\",\"zh-cn\":\"把查询接口封装成 MCP 工具\"}},{\"id\":\"design-tool-schema\",\"query\":\"Design the parameters and return values for this MCP tool.\",\"i18n\":{\"en\":\"Design the parameters and return values for this MCP tool.\",\"ja\":\"このMCPツールの引数と戻り値を設計して。\",\"zh-cn\":\"设计 MCP 工具的参数和返回值\"}},{\"id\":\"test-mcp-server\",\"query\":\"Add tests for this MCP server.\",\"i18n\":{\"en\":\"Add tests for this MCP server.\",\"ja\":\"このMCPサーバーにテストを追加して。\",\"zh-cn\":\"给这个 MCP 服务补上对应的测试\"}}],\"skill_id\":\"anthropics/skills/mcp-builder\",\"name\":\"mcp-builder\",\"display_name\":\"mcp-builder\",\"description\":\"Guide for creating high-quality MCP (Model Context Protocol) servers that enable LLMs to interact with external services through well-designed tools. Use when building MCP servers to integrate external APIs or services, whether in Python (FastMCP) or Node/TypeScript (MCP SDK).\",\"i18n\":{\"description\":{\"en\":\"Turn an API or external service into an MCP server a model can use. Plan the tools, inputs, and outputs, then implement and test them. Use it to connect an existing system or check whether an MCP tool’s parameters and responses are clear.\",\"ja\":\"外部の API やサービスを、モデルから利用できる MCP サーバーにします。ツール名、引数、返す内容を設計し、実装とテストを進めます。既存システムの連携や、既存の MCP ツールの引数と戻り値を見直すときに使えます。\",\"zh-cn\":\"把外部 API 或服务做成可供模型调用的 MCP 服务器。可以梳理服务能力，设计工具名称、参数和返回内容，再选择合适"
+    },
+    {
+      "url": "https://api.trae.com.cn/extensions/api/-/plugin/categories?registry=trae-remote-official&product_name=web&chat_mode=code&package_type=prod&client_version=1.0.0.767",
+      "status": 200,
+      "type": "fetch",
+      "method": "GET",
+      "body": "{\"data\":{\"categories\":[{\"registry\":\"trae-remote-official\",\"category_key\":\"Featured\",\"display_name\":\"Featured\",\"i18n\":{\"en\":\"Featured\",\"ja\":\"おすすめ\",\"zh\":\"推荐\"},\"weight\":1000,\"status\":\"ACTIVE\"},{\"registry\":\"trae-remote-official\",\"category_key\":\"development_tools\",\"display_name\":\"Developer Tools\",\"i18n\":{\"en\":\"Developer Tools\",\"ja\":\"開発ツール\",\"zh\":\"开发工具\"},\"weight\":605,\"status\":\"ACTIVE\"},{\"registry\":\"trae-remote-official\",\"category_key\":\"productivity\",\"display_name\":\"效率提升\",\"i18n\":{\"en\":\"Productivity\",\"ja\":\"生産性向上\",\"zh\":\"效率提升\"},\"weight\":602,\"status\":\"ACTIVE\"},{\"registry\":\"trae-remote-official\",\"category_key\":\"ui_design\",\"display_name\":\"界面设计\",\"i18n\":{\"en\":\"UI Design\",\"ja\":\"UIデザイン\",\"zh\":\"界面设计\"},\"weight\":501,\"status\":\"ACTIVE\"},{\"registry\":\"trae-remote-official\",\"category_key\":\"research_analysis\",\"display_name\":\"调研分析\",\"i18n\":{\"en\":\"Research & Analysis\",\"ja\":\"リサーチ・分析\",\"zh\":\"调研分析\"},\"weight\":500,\"status\":\"ACTIVE\"},{\"registry\":\"trae-remote-official\",\"category_key\":\"content_creation\",\"display_name\":\"内容创作\",\"i18n\":{\"en\":\"Content Creation\",\"ja\":\"コンテンツ制作\",\"zh\":\"内容创作\"},\"weight\":450,\"status\":\"ACTIVE\"},{\"registry\":\"trae-remote-official\",\"category_key\":\"ecommerce\",\"display_name\":\"ecommerce marketing\",\"i18n\":{\"en\":\"ecommerce marketing\",\"ja\":\"ECマーケティング\",\"zh\":\"电商营销\"},\"weight\":410,\"status\":\"ACTIVE\"},{\"registry\":\"trae-remote-official\",\"category_key\":\"legal_compliance\",\"display_name\":\"Legal & Compliance\",\"i18n\":{\"ja\":\"法務・コンプライアンス\",\"zh\":\"法务合规\"},\"weight\":405,\"status\":\"ACTIVE\"},{\"registry\":\"trae-remote-official\""
+    },
+    {
+      "url": "https://api.trae.com.cn/extensions/api/-/plugin/list?page_size=200&registry=trae-remote-official&product_name=web&chat_mode=code&package_type=prod&client_version=1.0.0.767",
+      "status": 200,
+      "type": "fetch",
+      "method": "GET",
+      "body": "{\"data\":{\"plugins\":[{\"plugin_id\":\"fee89aac-1db3-4fc5-ba65-ee72f2c514cf\",\"name\":\"trae-remote-official:tashan-research-skills\",\"origin_plugin_name\":\"tashan-research-skills\",\"display_name\":\"他山科研\",\"description\":\"18 项高频科研 Skills，覆盖文献调研、研究构思、实验设计、数据分析、成果写作与论文审查等科研环节。\",\"i18n\":{\"description\":{\"en\":\"18 frequently used research Skills covering literature review, research ideation, experimental design, data analysis, academic writing, and manuscript review.\",\"ja\":\"文献調査、研究構想、実験設計、データ分析、成果執筆、論文審査などの研究工程をカバーする、使用頻度の高い18種類のResearch Skillsです。\",\"zh-cn\":\"18 项高频科研 Skills，覆盖文献调研、研究构思、实验设计、数据分析、成果写作与论文审查等科研环节。\"},\"display_name\":{\"en\":\"Tashan Research\",\"ja\":\"Tashan Research\",\"zh-cn\":\"他山科研\"},\"onboarding_usage\":{\"en\":\"Turn research questions into study plans and refine manuscript text. When preparing a project, design experiments and estimate sample sizes; before submission, check citations and organize responses to reviewers.\",\"ja\":\"研究課題を研究計画にまとめ、論文の文章を磨けます。課題の準備では実験設計やサンプルサイズの推定、投稿前には引用の確認や査読への回答整理ができます。\",\"zh-cn\":\"帮你把科研问题整理成研究方案，并打磨论文文本。准备课题时，可设计实验和估算样本量；投稿前也可核对引用、整理审稿回复。\"}},\"author\":\"国科大他山\",\"cdn_uri\":\"p11-market.byteimg.com\",\"tos_uri\":\"tos-cn-i-17oceyzymr/plugins\",\"version\":\"1.0.0\",\"source\":\"INTERNAL_UPLOAD\",\"registry\":\"trae-remote-official\",\"publisher_type\":\"THIRD_PARTY\",\"local_available\":true,\"cloud_available\":true,\"categories\":[\"student_special\",\"productivity\",\"research_analysis\"],\"category_weight\":2000,\"created_at\":1787503932000,\"updated_at\":1795080096000,\"pinned\":0,\"status\":\"PUBLISHED\",\"visib"
+    },
+    {
+      "url": "https://api.trae.com.cn/extensions/api/-/plugin/list?page_size=200&page_token=200&registry=trae-remote-official&product_name=web&chat_mode=code&package_type=prod&client_version=1.0.0.767",
+      "status": 200,
+      "type": "fetch",
+      "method": "GET",
+      "body": "{\"data\":{\"plugins\":[{\"plugin_id\":\"a278b876-455d-4bf6-8e3f-016b17401925\",\"name\":\"trae-remote-official:starbucks-order\",\"origin_plugin_name\":\"starbucks-order\",\"display_name\":\"星巴克中国点单助手\",\"description\":\"通过星巴克中国 MCP 查询门店、菜单、会员与订单，并安全完成啡快自取和专星送点单。\",\"i18n\":{\"description\":{\"en\":\"Use Starbucks China MCP to find stores and menus, check membership and orders, and safely prepare pickup or delivery orders.\",\"ja\":\"スターバックス中国 MCP を使用して店舗、メニュー、会員情報、注文を確認し、店頭受取またはデリバリー注文を安全に準備します。\",\"zh-cn\":\"通过星巴克中国 MCP 查询门店、菜单、会员与订单，并安全完成啡快自取和专星送点单。\"},\"display_name\":{\"en\":\"Starbucks China Ordering Assistant\",\"ja\":\"スターバックス中国 注文アシスタント\",\"zh-cn\":\"星巴克中国点单助手\"}},\"author\":\"Starbucks China\",\"cdn_uri\":\"p11-market.byteimg.com\",\"tos_uri\":\"tos-cn-i-17oceyzymr/plugins\",\"version\":\"0.0.2\",\"source\":\"INTERNAL_UPLOAD\",\"registry\":\"trae-remote-official\",\"publisher_type\":\"THIRD_PARTY\",\"local_available\":true,\"cloud_available\":true,\"category_weight\":0,\"created_at\":1787301251000,\"updated_at\":1787647095000,\"pinned\":0,\"status\":\"PUBLISHED\",\"visibility\":\"PUBLIC\",\"is_deleted\":false,\"icon_url\":\"https://p11-market.byteimg.com/tos-cn-i-17oceyzymr/plugins/1/a278b876-455d-4bf6-8e3f-016b17401925/icons/3eb9b83f-c938-4ed1-bfc5-d54439e1b32b.png\",\"recommended\":false,\"default_installed\":false,\"user_control_policy\":\"{\\\"default_enabled\\\": true, \\\"tag_theme_color\\\": \\\"\\\", \\\"plugin_toggleable\\\": true, \\\"locked_capabilities\\\": [], \\\"plugin_uninstallable\\\": true, \\\"capability_toggleable\\\": true, \\\"show_in_home_available_plugins\\\": true}\",\"downloads_count\":"
+    },
+    {
+      "url": "https://api.trae.ai/icube/api/v1/native/version/trae/cn/latest",
+      "status": 200,
+      "type": "fetch",
+      "method": "GET",
+      "body": "{\"success\":true,\"status\":\"success\",\"message\":\"\",\"data\":{\"manifest\":{\"win32\":{\"download\":[{\"region\":\"cn\",\"x64\":\"https://lf-cdn.trae.com.cn/obj/trae-com-cn/pkg/app/releases/stable/2.3.116726/win32/TRAE_CN-Setup-x64.exe\"},{\"region\":\"sg\",\"x64\":\"https://lf-cdn.trae.ai/obj/trae-ai-sg/pkg/app/releases/stable/2.3.116726/win32/TRAE_CN-Setup-x64.exe\"},{\"region\":\"va\",\"x64\":\"https://lf-cdn.trae.ai/obj/trae-ai-us/pkg/app/releases/stable/2.3.116726/win32/TRAE_CN-Setup-x64.exe\"},{\"region\":\"usttp\"}],\"versions\":[{\"region\":\"cn\",\"arch\":\"x64\",\"url\":\"https://lf-cdn.trae.com.cn/obj/trae-com-cn/pkg/app/releases/stable/2.3.116726/win32/TRAE_CN-Setup-x64.exe\",\"version\":\"3.4.33\"},{\"region\":\"sg\",\"arch\":\"x64\",\"url\":\"https://lf-cdn.trae.ai/obj/trae-ai-sg/pkg/app/releases/stable/2.3.116726/win32/TRAE_CN-Setup-x64.exe\",\"version\":\"3.4.33\"},{\"region\":\"va\",\"arch\":\"x64\",\"url\":\"https://lf-cdn.trae.ai/obj/trae-ai-us/pkg/app/releases/stable/2.3.116726/win32/TRAE_CN-Setup-x64.exe\",\"version\":\"3.4.33\"}]},\"darwin\":{\"download\":[{\"region\":\"cn\",\"apple\":\"https://lf-cdn.trae.com.cn/obj/trae-com-cn/pkg/app/releases/stable/2.3.116726/darwin/TRAE_CN-darwin-arm64.dmg\",\"intel\":\"https://lf-cdn.trae.com.cn/obj/trae-com-cn/pkg/app/releases/stable/2.3.116726/darwin/TRAE_CN-darwin-x64.dmg\"},{\"region\":\"sg\",\"apple\":\"https://lf-cdn.trae.ai/obj/trae-ai-sg/pkg/app/releases/stable/2.3.116726/darwin/TRAE_CN-darwin-arm64.dmg\",\"intel\":\"https://lf-cdn.trae.ai/obj/trae-ai-sg/pkg/app/releases/stable/2.3.116726/darwin/TRAE_CN-darwin-x64.dmg\"},{"
+    },
+    {
+      "url": "https://api.trae.ai/icube/api/v1/native/version/trae/cn/latest",
+      "status": 200,
+      "type": "fetch",
+      "method": "GET",
+      "body": "{\"success\":true,\"status\":\"success\",\"message\":\"\",\"data\":{\"manifest\":{\"win32\":{\"download\":[{\"region\":\"cn\",\"x64\":\"https://lf-cdn.trae.com.cn/obj/trae-com-cn/pkg/app/releases/stable/2.3.116726/win32/TRAE_CN-Setup-x64.exe\"},{\"region\":\"sg\",\"x64\":\"https://lf-cdn.trae.ai/obj/trae-ai-sg/pkg/app/releases/stable/2.3.116726/win32/TRAE_CN-Setup-x64.exe\"},{\"region\":\"va\",\"x64\":\"https://lf-cdn.trae.ai/obj/trae-ai-us/pkg/app/releases/stable/2.3.116726/win32/TRAE_CN-Setup-x64.exe\"},{\"region\":\"usttp\"}],\"versions\":[{\"region\":\"cn\",\"arch\":\"x64\",\"url\":\"https://lf-cdn.trae.com.cn/obj/trae-com-cn/pkg/app/releases/stable/2.3.116726/win32/TRAE_CN-Setup-x64.exe\",\"version\":\"3.4.33\"},{\"region\":\"sg\",\"arch\":\"x64\",\"url\":\"https://lf-cdn.trae.ai/obj/trae-ai-sg/pkg/app/releases/stable/2.3.116726/win32/TRAE_CN-Setup-x64.exe\",\"version\":\"3.4.33\"},{\"region\":\"va\",\"arch\":\"x64\",\"url\":\"https://lf-cdn.trae.ai/obj/trae-ai-us/pkg/app/releases/stable/2.3.116726/win32/TRAE_CN-Setup-x64.exe\",\"version\":\"3.4.33\"}]},\"darwin\":{\"download\":[{\"region\":\"cn\",\"apple\":\"https://lf-cdn.trae.com.cn/obj/trae-com-cn/pkg/app/releases/stable/2.3.116726/darwin/TRAE_CN-darwin-arm64.dmg\",\"intel\":\"https://lf-cdn.trae.com.cn/obj/trae-com-cn/pkg/app/releases/stable/2.3.116726/darwin/TRAE_CN-darwin-x64.dmg\"},{\"region\":\"sg\",\"apple\":\"https://lf-cdn.trae.ai/obj/trae-ai-sg/pkg/app/releases/stable/2.3.116726/darwin/TRAE_CN-darwin-arm64.dmg\",\"intel\":\"https://lf-cdn.trae.ai/obj/trae-ai-sg/pkg/app/releases/stable/2.3.116726/darwin/TRAE_CN-darwin-x64.dmg\"},{"
+    },
+    {
+      "url": "https://mon.zijieapi.com/monitor_browser/collect/batch/?biz_id=solo_web",
+      "status": 204,
+      "type": "xhr",
+      "method": "POST",
+      "body": ""
+    },
+    {
+      "url": "https://mon.zijieapi.com/monitor_browser/collect/batch/?biz_id=solo_web",
+      "status": 204,
+      "type": "xhr",
+      "method": "POST",
+      "body": ""
+    },
+    {
+      "url": "https://www.trae.cn/api/login?req_source=3&redirect_url=https%3A%2F%2Fwork.trae.cn%2F&login_platform=solo_web&theme=light&solo_theme=ide",
+      "status": 302,
+      "type": "document",
+      "method": "GET"
+    },
+    {
+      "url": "https://accounts.doubao.com/authorize?theme=light&locale=zh-CN&template_id=7704906913376455930&scope=user_info&callback_info=user_type&redirect_uri=https%3A%2F%2Fwww.trae.cn%2Fsso-callback&client_key=tywuefgcuzyrgjf0&app_id=711126&state=eyJzZWFyY2giOiJyZXFfc291cmNlPTMmcmVkaXJlY3RfdXJsPWh0dHBzJTNBJTJGJTJGd29yay50cmFlLmNuJTJGJmxvZ2luX3BsYXRmb3JtPXNvbG9fd2ViJnRoZW1lPWxpZ2h0JnNvbG9fdGhlbWU9aWRlIiwibW9kZSI6ImF1dGhvcml6ZSIsIm5vbmNlIjoiMjM2YzVkNTQtYzUzZi00ZjdkLTg3NDEtYmYyZDc5M2RhODY0IiwiZXhwaXJlcyI6MTc5NzE4OTc1MDQzMH0&track_params=%7B%22req_source%22%3A3%2C%22login_channel%22%3A%22ide_platform%22%2C%22login_platform%22%3A%22solo_web%22%7D&extra_login_methods=%5B%7B%22name%22%3A%22%E4%BD%BF%E7%94%A8+TRAE+%E8%B4%A6%E5%8F%B7%E7%99%BB%E5%BD%95%22%2C%22url%22%3A%22https%3A%2F%2Fconsole.enterprise.trae.cn%2Flogin%22%7D%5D",
+      "status": 200,
+      "type": "document",
+      "method": "GET"
+    },
+    {
+      "url": "https://mon.zijieapi.com/monitor_browser/collect/batch/?biz_id=solo_web",
+      "status": 204,
+      "type": "xhr",
+      "method": "POST"
+    },
+    {
+      "url": "https://opt.doubao.com/monitor_web/settings/browser-settings?bid=flow_web&store=1",
+      "status": 200,
+      "type": "xhr",
+      "method": "GET",
+      "body": "{\"data\":{\"sample\":{\"sample_rate\":1,\"include_users\":[\"9acebc95-f6c6-4bfc-b277-01b0360ff7d7\",\"1269303576890596\",\"1339664354254928\",\"3222006929827048\",\"1357250807206392\",\"442463275455115\",\"829483455359476\",\"2324829909822716\",\"3855348751934734\",\"1533181199399299\",\"618389921860716\",\"1717854113891488\",\"2676674934611707\",\"2676674934611707\",\"495251154024755\",\"2782241538454812\",\"3265992695488304\",\"2659081899219182\",\"248966390755392\",\"759116480657325\",\"2043353803267579\",\"723942356556894\",\"3890544367634867\",\"3009826817835028\",\"2406163351083917\",\"4408416444892272\",\"2461164864813530\",\"4364426590554663\",\"3352891248609945\",\"3644243476484160\",\"3704713942936970\",\"zhukunkun\",\"956988081592484\",\"2944920431902259\",\"1571643495311385\",\"1417737833028240\"],\"sample_granularity\":\"session\",\"rules\":[{\"name\":\"js_error\",\"enable\":true,\"sample_rate\":1,\"conditional_sample_rules\":[{\"sample_rate\":0,\"filter\":{\"type\":\"and\",\"children\":[{\"type\":\"rule\",\"field\":\"payload.error.message\",\"op\":\"eq\",\"groupKey\":\"\",\"values\":[\"Bad end offset: 5290537\"]},{\"type\":\"rule\",\"field\":\"payload.error.name\",\"op\":\"eq\",\"groupKey\":\"\",\"values\":[\"UnknownErrorException\"]}]}},{\"sample_rate\":0,\"filter\":{\"type\":\"and\",\"children\":[{\"type\":\"rule\",\"field\":\"payload.error.message\",\"op\":\"eq\",\"groupKey\":\"\",\"values\":[\"UCShellJava.sdkEventFire is not a function\"]},{\"type\":\"rule\",\"field\":\"payload.error.name\",\"op\":\"eq\",\"groupKey\":\"\",\"values\":[\"TypeError\"]}]}},{\"sample_rate\":0,\"filter\":{\"type\":\"and\",\"children\":[{\"type\":\"rule\",\"field\":\"payload.error.message\""
+    },
+    {
+      "url": "https://accounts.doubao.com/passport/account/info/v2/?aid=497858&account_sdk_source=web&sdk_version=2.2.11-doubao.0&flow_sso_version=3.49.1&flow_sso_platform=web&device_platform=",
+      "status": 200,
+      "type": "xhr",
+      "method": "GET",
+      "body": "{\"data\":{\"description\":\"会话过期，请重新登录\",\"error_code\":13,\"name\":\"account_info_error\",\"session_key\":\"\",\"user_id\":0},\"message\":\"error\"}"
+    },
+    {
+      "url": "https://mcs.doubao.com/webid",
+      "status": 200,
+      "type": "xhr",
+      "method": "POST",
+      "body": "{\"e\":0,\"web_id\":\"7718867269941462569\"}"
+    },
+    {
+      "url": "https://accounts.doubao.com/check_and_get_text/00d51bf0012811ee97fd5fdb0b0365a9/normal/web?lang=zh,zh",
+      "status": 200,
+      "type": "xhr",
+      "method": "GET",
+      "body": "{\"message\":{\"Data\":{\"- model_menu_option_desc_work_task_2.1pro_cn\":\"执行 agent 任务，2.1 Pro\",\"- model_menu_option_desc_work_task_2.1turbo_cn\":\"执行 agent 任务，2.1 Turbo\",\"11\":\"啊\",\"11_11_cn\":\"示例\",\"20240901_Cici_onboarding_1\":\"你能为我做什么呢？\",\"20240901_Cici_onboarding_10\":\"有什么简单的解压方式呢？\",\"20240901_Cici_onboarding_11\":\"帮我写份简历大纲\",\"20240901_Cici_onboarding_12\":\"规划一趟旅程，像当地人一样体验东京\",\"20240901_Cici_onboarding_13\":\"写一篇关于全球变暖的文章\",\"20240901_Cici_onboarding_14\":\"创作一份有关护肤的 TikTok 脚本\",\"20240901_Cici_onboarding_15\":\"画一幅画，摄影，侧面视角，海滩边的迷人男性\",\"20240901_Cici_onboarding_16\":\"如何烹饪印度咖喱鸡？\",\"20240901_Cici_onboarding_17\":\"如何向暗恋对象表白？\",\"20240901_Cici_onboarding_18\":\"制定一个为期 1 个月的运动计划\",\"20240901_Cici_onboarding_19\":\"给朋友生日惊喜的点子\",\"20240901_Cici_onboarding_2\":\"查询今天的天气\",\"20240901_Cici_onboarding_20\":\"写一则甜蜜的短信给我的暗恋对象\",\"20240901_Cici_onboarding_21\":\"用五岁小孩能懂的方式来解释虚拟现实\",\"20240901_Cici_onboarding_22\":\"规划一趟旅程，像当地人一样体验夏威夷\",\"20240901_Cici_onboarding_3\":\"有什么便宜的午餐可以做？\",\"20240901_Cici_onboarding_4\":\"如何在 Excel 中找到重复的数据？\",\"20240901_Cici_onboarding_5\":\"哪款手机最划算？\",\"20240901_Cici_onboarding_6\":\"分析 2024 年全球经济\",\"20240901_Cici_onboarding_7\":\"用五岁小孩能懂的方式来解释黑洞\",\"20240901_Cici_onboarding_8\":\"推荐一些适合新手的运动\",\"20240901_Cici_onboarding_9\":\"有哪些约会的好点子呢？\",\"20241205_Cici_onboarding_latestNews\":\"今天有什么新闻？\",\"20241205_Cici_onboarding_sportsNews\":\"现在有什么体育新闻热点？\",\"20250127_Cici_onboarding_2024_economy\":\"分析 2024 年全球经济\",\"20250127_Cici_onboarding_2025_economy\":\"分析 2024 年全球经济\",\"20250127_Cici_onboarding_affordable_phone\":\"最值得购买的实惠手机\",\"20250127_Cici_onboarding_ai_develo"
+    },
+    {
+      "url": "https://mcs.doubao.com/service/2/abtest_config/",
+      "status": 200,
+      "type": "xhr",
+      "method": "POST",
+      "body": "{\"data\":{\"VMSDK\":{\"val\":0,\"vid\":\"92738916\"},\"ai_space_coding_tab_enable\":{\"val\":true,\"vid\":\"91057181\"},\"ai_space_enable_file_preview\":{\"val\":true,\"vid\":\"91199715\"},\"ai_space_media_askdoubao_enable\":{\"val\":true,\"vid\":\"91007794\"},\"ai_space_use_new_download\":{\"val\":true,\"vid\":\"90982815\"},\"ai_space_use_new_file_preview\":{\"val\":true,\"vid\":\"91231835\"},\"always_show_writing_upload_btn\":{\"val\":true,\"vid\":\"90938185\"},\"artifact_share_resource_types\":{\"val\":[2,4],\"vid\":\"90968384\"},\"auto_exit_skill\":{\"val\":true,\"vid\":\"90125743\"},\"chat_input_new_layout\":{\"val\":true,\"vid\":\"90165874\"},\"chat_list_type\":{\"val\":1,\"vid\":\"90114498\"},\"cmd_user_logout\":{\"val\":true,\"vid\":\"91310099\"},\"create_bot_auto_fill_web\":{\"val\":true,\"vid\":\"90117286\"},\"ec_tabkit_schema_rules_v2\":{\"val\":{\"anchor_url_host\":[\".bytegecko.com\",\".douyin.com\",\".jinritemai.com\",\".ecombdpage.com\",\"lf6-sourcecdn-tos.pstatp.com\",\"webcast.amemv.com\"],\"api_url_host\":[\".ecombdapi.com\",\".snssdk.com\",\".ecombdpage.com\",\"lf6-sourcecdn-tos.pstatp.com\"],\"ssr_url_host\":[\".ecombdapi.com\",\".snssdk.com\",\".ecombdpage.com\",\"lf6-sourcecdn-tos.pstatp.com\"],\"verify_mode\":2,\"version\":\"3\"},\"vid\":\"92319764\"},\"enable_academic_search_in_guidance_page\":{\"val\":true,\"vid\":\"90350953\"},\"enable_ai_read_new_guidance\":{\"val\":true,\"vid\":\"90968141\"},\"enable_ai_space\":{\"val\":true,\"vid\":\"90618308\"},\"enable_ai_space_skill\":{\"val\":true,\"vid\":\"90348277\"},\"enable_asr\":{\"val\":true,\"vid\":\"90127854\"},\"enable_mindmap_preset_prompt\":{\"val\":true,\"vid\":\"90126811\"},\"enable_product_page"
+    },
+    {
+      "url": "https://mcs.doubao.com/list",
+      "status": 200,
+      "type": "xhr",
+      "method": "POST",
+      "body": "{\"e\":0,\"sc\":2,\"tc\":2,\"web_sdk_control\":{\"block_event\":[],\"log_settings_update_time\":0}}"
+    },
+    {
+      "url": "https://mcs.doubao.com/list",
+      "status": 200,
+      "type": "fetch",
+      "method": "POST",
+      "body": "{\"e\":0,\"sc\":2,\"tc\":2,\"web_sdk_control\":{\"block_event\":[],\"log_settings_update_time\":0}}"
+    },
+    {
+      "url": "https://accounts.doubao.com/ttwid/check/",
+      "status": 200,
+      "type": "xhr",
+      "method": "POST",
+      "body": "{\"status_code\":1002,\"message\":\"check not pass\",\"sub_status_code\":2001}"
+    },
+    {
+      "url": "https://accounts.doubao.com/service/settings/v3/?aid=497858&device_id=&version_code=34901&channel=flow_sso&caller_name=flow_account_web",
+      "status": 200,
+      "type": "xhr",
+      "method": "GET",
+      "body": "{\"data\":{\"__logid\":\"2026121403073126048D6B2172DF84AC9D\",\"settings_time\":1797016051,\"settings\":{\"device_info_overrides\": [{\"when\": {\"AppId\": {\"in\": [497858, 586864]}}, \"result\": {\"app_name_i18n\": \"\"}}, {\"when\": {\"AppId\": {\"not_in\": [508474], \"in\": [711126, 943841, 401734, 23376, 305817, 685343, 508474, 765783, 932203]}}, \"result\": {\"login_type_i18n\": \"passport_app_login_onekey_btn\"}}, {\"when\": {\"LoginTypeCode\": {\"eq\": 3}, \"PlatformNameEn\": {\"eq\": \"lark_open\"}}, \"result\": {\"login_type_i18n\": \"login_method_enterprise_account\"}}, {\"when\": {\"LoginAPPSource\": {\"eq\": 2}}, \"result\": {\"app_name_i18n\": \"login_app_feishu\", \"login_type_i18n\": \"login_method_doubao_account\"}}, {\"when\": {\"TerminalType\": {\"eq\": 1}, \"LoginAPPSource\": {\"eq\": 2}}, \"result\": {\"app_name_i18n\": \"login_app_feishu_pc\"}}, {\"when\": {\"TerminalType\": {\"eq\": 2}, \"LoginAPPSource\": {\"eq\": 2}}, \"result\": {\"app_name_i18n\": \"login_app_feishu_web\"}}, {\"when\": {\"AccountIsEnterprise\": {\"eq\": true}, \"LoginAPPSource\": {\"eq\": 2}}, \"result\": {\"login_type_i18n\": \"\"}}, {\"when\": {\"AppId\": {\"in\": [945916, 943841, 933851, 570678, 711126, 932203]}}, \"result\": {\"login_type_i18n\": \"\"}}, {\"when\": {\"LoginAPPSource\": {\"neq\": 2}, \"AppId\": {\"in\": [570678, 711126, 932203]}}, \"result\": {\"app_name_i18n\": \"login_app_doubao_web\"}}, {\"when\": {\"LoginAPPSource\": {\"eq\": 2}, \"AppId\": {\"in\": [570678, 711126, 932203]}}, \"result\": {\"app_name_i18n\": \"login_app_feishu_web\"}}, {\"when\": {\"LoginAPPSource\": {\"in\": [3, 4]}}, \"result\": {\"app_name_i18n\": \"passport_lo"
+    },
+    {
+      "url": "https://vcs.zijieapi.com/vc/setting?repoId=579047&aid=497858&iid=0&did=0",
+      "status": 200,
+      "type": "xhr",
+      "method": "POST",
+      "body": "{\"common\":{\"period\":5400000,\"alpha\":\"0.5\",\"retry_count\":3,\"retry_interval\":2000,\"rgb\":\"000000\",\"skip_launch\":0,\"use_jsb_request\":0,\"pre_create\":0,\"request_encrypt\":0,\"host\":{\"cn\":\"https://vcs.zijieapi.com/\",\"in\":\"\",\"sg\":\"https://vcs-sg.byteoversea.com/\",\"va\":\"https://vcs-va.byteoversea.com/\"},\"back_up_host\":{\"cn\":\"https://vcs.zijieapi.com/\",\"in\":\"\",\"sg\":\"https://vcs-sg.tiktokv.com/\",\"va\":\"https://vcs-va.tiktokv.com/\"},\"use_native_report\":0,\"use_dialog_size_v2\":1,\"ratio\":0,\"verify_use_dialog_v2\":0,\"identity_use_dialog_v2\":0,\"h5_load_retry_enable\":0,\"h5_load_timeout\":8000,\"verify_cancellable\":0,\"use_cache\":1,\"h5_verify_acc_switch\":1,\"h5_verify_gyro_switch\":1,\"sensor_update_interval\":0.05,\"sensor_max_num\":1200,\"popup_url\":{\"cn\":\"https://rmc.bytedance.com/verifycenter/normal-popup\"}},\"period\":0,\"qa\":{\"url\":{\"cn\":\"https://unpkg.byted-static.com/byted/secsdk-qa/1.2.8/build/index.html\",\"sg\":\"\",\"va\":\"\"},\"host\":{\"cn\":\"https://rc.zijieapi.com\",\"sg\":\"\",\"va\":\"\"},\"back_up_host\":{\"cn\":\"\",\"va\":\"\",\"sg\":\"\",\"boe\":\"\",\"in\":\"\"},\"js\":{},\"width\":300,\"height\":318},\"sms\":{\"url\":{\"cn\":\"https://unpkg.byted-static.com/byted/secsdk-mobile-original/1.9.10/build/index.html\",\"sg\":\"\",\"va\":\"\"},\"host\":{\"cn\":\"https://rc.zijieapi.com\",\"sg\":\"\",\"va\":\"\"},\"back_up_host\":{\"cn\":\"\",\"va\":\"\",\"sg\":\"\",\"boe\":\"\",\"in\":\"\"},\"js\":{\"cn\":\"https://unpkg.byted-static.com/byted/secsdk-mobile-original/1.9.10/build/index.js\",\"sg\":\"\",\"va\":\"\"},\"width\":0,\"height\":0},\"self_unpunish\":{\"url\":{\"cn\":\"https://unpkg.byted-static.com/byted/secsdk"
+    },
+    {
+      "url": "https://mon.zijieapi.com/monitor_web/settings/browser-settings?bid=verify_center_cn&store=1",
+      "status": 200,
+      "type": "xhr",
+      "method": "GET",
+      "body": "{\"data\":{\"sample\":{\"sample_rate\":1,\"include_users\":[],\"sample_granularity\":\"session\",\"rules\":[{\"name\":\"js_error\",\"enable\":true,\"sample_rate\":0,\"conditional_sample_rules\":[{\"sample_rate\":1,\"filter\":{\"type\":\"and\",\"children\":[{\"type\":\"rule\",\"field\":\"payload.error.filename\",\"op\":\"regex\",\"groupKey\":\"\",\"values\":[\"secsdk-captcha\",\"rc-verifycenter/verifycenter\"]}]}}]},{\"name\":\"http\",\"enable\":true,\"sample_rate\":0.01,\"conditional_sample_rules\":[]},{\"name\":\"performance\",\"enable\":true,\"sample_rate\":0.01,\"conditional_sample_rules\":[]},{\"name\":\"resource_error\",\"enable\":true,\"sample_rate\":0.01,\"conditional_sample_rules\":[{\"sample_rate\":1,\"filter\":{\"type\":\"and\",\"children\":[{\"type\":\"and\",\"children\":[{\"type\":\"rule\",\"field\":\"common.context.appId\",\"op\":\"eq\",\"groupKey\":\"\",\"values\":[\"2079\"]},{\"type\":\"rule\",\"field\":\"common.context.mark\",\"op\":\"eq\",\"groupKey\":\"\",\"values\":[\"verifycenter-load\"]}]}]}}]},{\"name\":\"resource\",\"enable\":true,\"sample_rate\":0.01,\"conditional_sample_rules\":[{\"sample_rate\":1,\"filter\":{\"type\":\"and\",\"children\":[{\"type\":\"and\",\"children\":[{\"type\":\"rule\",\"field\":\"common.context.appId\",\"op\":\"eq\",\"groupKey\":\"\",\"values\":[\"2079\"]},{\"type\":\"rule\",\"field\":\"common.context.mark\",\"op\":\"eq\",\"groupKey\":\"\",\"values\":[\"verifycenter-load\"]}]}]}}]},{\"name\":\"custom\",\"enable\":true,\"sample_rate\":0.01,\"conditional_sample_rules\":[{\"sample_rate\":0.0001,\"filter\":{\"type\":\"and\",\"children\":[{\"type\":\"rule\",\"field\":\"payload.name\",\"op\":\"eq\",\"groupKey\":\"\",\"values\":[\"iframe_not_ready\"]}]}}]},{\"name\":\"performance_ti"
+    },
+    {
+      "url": "https://accounts.doubao.com/ttwid/register/",
+      "status": 200,
+      "type": "xhr",
+      "method": "POST",
+      "body": "{\"status_code\":0,\"message\":\"register success\",\"sub_status_code\":2003}"
+    },
+    {
+      "url": "https://accounts.feishu.cn/accounts/bff/api/template_info",
+      "status": 200,
+      "type": "fetch",
+      "method": "POST",
+      "body": "{\"code\":0,\"data\":{\"edit_user\":\"王文政\",\"update_time\":1795083151375}}"
+    },
+    {
+      "url": "https://accounts.doubao.com/service/settings/v3/?aid=711126&channel=flow_sso&device_id=&caller_name=flow_sso_website",
+      "status": 200,
+      "type": "xhr",
+      "method": "GET",
+      "body": "{\"data\":{\"__logid\":\"2026121403073126048D6B2172DF84ACA4\",\"settings_time\":1797016051,\"settings\":{\"web_mfa\": {\"497858\": {\"origins\": [\"https://www.doubao.com\"]}, \"663052\": {\"origins\": [\"https://find.doubao.com\", \"https://cloud.doubao.com\", \"https://photos.doubao.com\"]}}, \"sso\": {\"1065636\": {\"product_name_en\": \"Doubao Open Platform\", \"terms\": {\"replace\": {\"privacy_policy\": {\"link\": \"https://open.doubao.com/privacy\"}, \"terms_of_service\": {\"link\": \"https://open.doubao.com/terms\"}}}, \"product_name\": \"豆包开放平台\", \"third_party_auth\": [\"aweme_v2\", \"enterprise\"]}, \"685343\": {\"product_name_en\": \"Doubao IME\", \"terms\": {\"replace\": {\"privacy_policy\": {\"link\": \"https://lf3-cdn-tos.draftstatic.com/obj/ies-hotsoon-draft/wave_ime/ime_privacy_policy.html\"}, \"terms_of_service\": {\"link\": \"https://lf3-cdn-tos.draftstatic.com/obj/ies-hotsoon-draft/wave_ime/ime_privacy_user_agreement.html\"}}}, \"product_name\": \"豆包输入法\"}, \"238571\": {\"product_name_en\": \"VolcanoEngine\", \"product_name\": \"火山引擎\", \"origins\": [\"https://signin.volcengine.com\"]}, \"3569\": {\"product_name_en\": \"VolcanoEngine\", \"product_name\": \"火山引擎\", \"origins\": [\"https://signin.volcengine.com\"]}, \"1037709\": {\"product_name_en\": \"Doubao App Plugin Platform\", \"product_name\": \"豆包应用插件平台\"}}, \"metadata\": {\"product_name_en\": \"TRAE\", \"terms\": {\"replace\": {\"privacy_policy\": {\"link\": \"https://www.trae.cn/privacy-policy\"}, \"terms_of_service\": {\"link\": \"https://www.trae.cn/terms-of-service\"}}}, \"unified_login_config\": {\"from_source\": \"14\", \"enabled\": true, \"app_id\""
+    },
+    {
+      "url": "https://accounts.doubao.com/passport/web/auth/get_oauth_token/?passport_jssdk_version=4.4.6&passport_jssdk_type=normal&is_from_ttaccountsdk=1&aid=497858&language=zh&account_app_language=zh-CN&ts=1797163200&multi_login=1&account_sdk_source=web&account_sdk_source_info=7e276d64776172647760466a6b66707777606b667c273f30292772606761776c736077273f717770602927666d776a686061776c736077273f63646976602927766d60696961776c736077273f63646976602927756970626c6b76273f3029276c6b6b60774d606c626d71273f3c353529276c6b6b6077526c61716d273f3431313529276a707160774d606c626d71273f3c353529276a70716077526c61716d273f3431313529277260676269273f7e2773606b616a77273f27426a6a626960254c6b662b252d426a6a6269602c27292777606b6160776077273f27444b424940252d426a6a62696029255370696e646b25342b362b35252d56726c6371566d64616077254160736c6660252d5670677f60776a2c252d357d35353535463541402c2c292556726c6371566d646160772561776c7360772c277829276470716a6864716c6a6b273f7e2776273f27353535353535353527292766273f273535353527292775273f27343535353535352729277634273f2734353435353535352729276634273f27353534342729277534273f273427782927756077636a7768646b6660273f7e27716c68604a776c626c6b273f34323c32343d3d3d30353737322b342927707660614f564d606475566c7f60273f363236323131303129276b64736c6264716c6a6b516c686c6b62273f7e276160666a616061476a617c566c7f60273f36313d3c3d2927606b71777c517c7560273f276b64736c6264716c6a6b2729276c6b6c716c64716a77517c7560273f276b64736c6264716c6a6b2729276b646860273f276d717175763f2a2a6466666a706b71762b616a7067646a2b666a682a6470716d6a776c7f603a716d60686038696c626d7123696a66646960387f6d28464b2371606875696471605a6c6138323235313c35333c34363632333130303c36352376666a756038707660775a6c6b636a23666469696764666e5a6c6b636a38707660775a717c7560237760616c776066715a70776c386d717175762036442037432037437272722b717764602b666b20374376766a28666469696764666e2366696c606b715a6e607c38717c727060636266707f7c77626f6335236475755a6c613832343434373323767164716038607c4f7f5f52437c5c37626c4a6c4f7c5f5d436366373c3466684b69555148686668536e645d4f695c365763615d4f7655526d35614d477f4f514b474f514f424f514f4261373c7c647c30356668436949684b704f514f424f687d735f3769705d3647765c5d576867364f71555d4b7367423c636137536c4f6b576a5f52346955527d755f376d354f6b4b7367423c6361426d696752503c645257694c6c726c67523c6e5f564c334c68433461426d73666869335f564c764c68307367684b694c6f6a6c486f48375c7f536e4b5154715c7f507f5f6c35355f6f616e495162364b4140715c685c7c5f4166304837576d4a415c354c6c726c5f5d6d72645d4f69667c4c33485166304b7f40314a5166344841547f484d3523717764666e5a756477646876382032472037377760745a766a7077666020373720364436203746203737696a626c6b5a666d646b6b60692037372036442037376c61605a75696471636a7768203737203746203737696a626c6b5a75696471636a7768203737203644203737766a696a5a72606720373720324123607d7177645a696a626c6b5a6860716d6a6176382030472032472037376b646860203737203644203737204031204741204743204032203c3120443d2e515744402e20403d204731204433204030203d43204732204032203c3c204747204030204741203c302037372037462037377077692037372036442037376d71717576203644203743203743666a6b766a69602b606b71607775776c76602b717764602b666b203743696a626c6b20373720324120304127292777606b61607747696a666e6c6b62567164717076273f276b6a6b2867696a666e6c6b62272927766077736077516c686c6b62273f2766616b286664666d602960616260296a776c626c6b296c6b6b6077296761286061606b7d28766077736077286d646b6169602877607470607671272927627069605671647771273f276b6a6b602729276270696041707764716c6a6b273f276b6a6b60277878292767776a72766077273f7e2771273f2730363334303d3d3d34323c3234272927676c715a75776a716a666a69273f27272927676c715a6d6069756077273f63646976607878&biz_trace_id=6b35fe10&device_platform=web&flow_sso_version=3.49.1&flow_sso_platform=web&device_id=&os_type=2&terminal_type=2&sign=58de6d3e2dc96172bb39d9c5d1a7ac9919887ea74f8838ea1cb1f03d92bfe3d5&qs=6466666a706b715a6475755a69646b6270646260296466666a706b715a76616e5a766a70776660296466666a706b715a76616e5a766a707766605a6c6b636a29646c6129676c7f5a71776466605a6c61296160736c66605a6c61296160736c66605a75696471636a77682963696a725a76766a5a75696471636a77682963696a725a76766a5a736077766c6a6b296c765a63776a685a71716466666a706b7176616e&a_bogus=my0RgH67QoQjcdFSucaeyS3RXuRMrTujoei2beq5SoulyqUOb%2F1AmS-Kjxwvs%2FDJ2Ysiie37sV%2FyYExOqb5F5AHkqmkvS8GRDTVVVL8o2qq6b0vsDrj0CLsFwwBCW5sL-5c4iIf564FH2gO3gpckAZPe9%2Fzx4mvZPHOyks4iC3WDIQmaDVxACS8gNhePmG9UsCY%3D",
+      "status": 200,
+      "type": "xhr",
+      "method": "POST",
+      "body": "{\"data\":{\"captcha\":\"\",\"desc_url\":\"\",\"description\":\"会话过期，请重新登录\",\"error_code\":1},\"message\":\"error\"}"
+    },
+    {
+      "url": "https://accounts.doubao.com/alice/user/launch?version_code=20800&language=zh&device_platform=web&aid=497858&real_aid=497858&pkg_type=release_version&region=&device_id=&use-olympus-account=1&web_tab_id=114d8fbc-b808-4c39-a4da-f6d86521408a&a_bogus=DvsnDt77D25nCdKt8Oa3ySV5dCRArPSjblT2WnHRHoTULhtObAl9mJPKnOwf4%2FfJdSkzie1HDVMPYxnaZY-IVI9pwmpfSP7ygtV9VzmL0qqXY0vsEHbkCu8zwwsC854L-QcXi1f5U4F92oQ3EZciAZFt9%2FzxsYiZPqxjkmWiC3ADImRaEIx9CSsgThtGQaO6s9b%3D",
+      "status": 200,
+      "type": "xhr",
+      "method": "POST",
+      "body": "{\"code\":0,\"msg\":\"\",\"data\":{\"config\":{\"frontier_app_key\":\"\",\"frontier_access_key\":\"\",\"frontier_app_id\":\"0\",\"frontier_product_id\":\"0\",\"frontier_domain\":\"\",\"sami_token\":\"\",\"sami_app_key\":\"\",\"message_service_id\":\"0\",\"ws_app_key\":\"\",\"ws_access_key\":\"\",\"ws_app_id\":\"0\",\"ws_product_id\":\"0\",\"ws_domain\":\"\",\"audio_token\":\"\",\"audio_app_key\":\"\",\"ttwid\":\"\",\"web_id\":\"0\",\"action_service_id\":\"0\",\"im_service_id\":\"33554695\",\"enterprise_audio_app_key\":\"\",\"enterprise_call_app_key\":\"\"},\"model_list\":null,\"voice_list\":null,\"sec_user_id\":\"\",\"assistant_bot_id\":\"0\",\"new_voice_list\":null,\"timestamp\":0,\"icon_list\":null,\"debug\":false,\"speech_language_list\":null,\"share_info\":null,\"feedback_email\":\"\",\"feedback_meta\":null,\"feedback_placeholder\":\"\",\"bot_language_list\":null,\"feature_config\":null,\"profile_enable\":false,\"bot_report_reason_list\":null,\"message_report_reason_list\":null,\"country\":\"\",\"allow_ugc_voice\":null,\"landing_config\":null,\"ugc_voice_icon_list\":null,\"asr_model_map\":null,\"upload_file_allowed_types\":null,\"preview_url_prefixes\":[\"/app/\",\"/base/\",\"/base/workspace/\",\"/bitable/\",\"/doc/\",\"/docs/\",\"/docx/\",\"/docx/sync/\",\"/doubao/sharing/\",\"/drive/file/\",\"/file/\",\"/mindnote/\",\"/mindnotes/\",\"/p/\",\"/page/\",\"/sheet/\",\"/sheets/\",\"/slides/\",\"/space/bitable/\",\"/space/doc/\",\"/space/docx/\",\"/space/file/\",\"/space/mindnote/\",\"/space/sheet/\",\"/space/slides/\",\"/space/wiki/\",\"/sync/\",\"/wiki/\",\"/wiki/space/\",\"/workspace/base/\",\"/workspace/doc/\",\"/workspace/docs/\",\"/workspace/docx/\",\"/workspace/file/\",\"/workspace/mindn"
+    },
+    {
+      "url": "https://accounts.doubao.com/accounts/page/enterprise_login?no_trap=1&brand=feishu&biz_scene=doubao_common_login&force_login=1&flow_track_id=0ddc0d0b-ec0f-4ebb-a334-5dfa533aa207&app_id=183&from_source=14&template_id=7704906913376455930&redirect_uri=https%3A%2F%2Faccounts.doubao.com%2Fauthorize%3Ftheme%3Dlight%26locale%3Dzh-CN%26template_id%3D7704906913376455930%26scope%3Duser_info%26callback_info%3Duser_type%26redirect_uri%3Dhttps%253A%252F%252Fwww.trae.cn%252Fsso-callback%26client_key%3Dtywuefgcuzyrgjf0%26app_id%3D711126%26state%3DeyJzZWFyY2giOiJyZXFfc291cmNlPTMmcmVkaXJlY3RfdXJsPWh0dHBzJTNBJTJGJTJGd29yay50cmFlLmNuJTJGJmxvZ2luX3BsYXRmb3JtPXNvbG9fd2ViJnRoZW1lPWxpZ2h0JnNvbG9fdGhlbWU9aWRlIiwibW9kZSI6ImF1dGhvcml6ZSIsIm5vbmNlIjoiMjM2YzVkNTQtYzUzZi00ZjdkLTg3NDEtYmYyZDc5M2RhODY0IiwiZXhwaXJlcyI6MTc5NzE4OTc1MDQzMH0%26track_params%3D%257B%2522req_source%2522%253A3%252C%2522login_channel%2522%253A%2522ide_platform%2522%252C%2522login_platform%2522%253A%2522solo_web%2522%257D%26extra_login_methods%3D%255B%257B%2522name%2522%253A%2522%25E4%25BD%25BF%25E7%2594%25A8%2BTRAE%2B%25E8%25B4%25A6%25E5%258F%25B7%25E7%2599%25BB%25E5%25BD%2595%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fconsole.enterprise.trae.cn%252Flogin%2522%257D%255D&extra_login_methods=%5B%7B%22name%22%3A%22%E4%BD%BF%E7%94%A8+TRAE+%E8%B4%A6%E5%8F%B7%E7%99%BB%E5%BD%95%22%2C%22url%22%3A%22https%3A%2F%2Fconsole.enterprise.trae.cn%2Flogin%22%7D%5D&login_doubao_type=c&theme=light&locale=zh-CN",
+      "status": 200,
+      "type": "document",
+      "method": "GET"
+    },
+    {
+      "url": "https://accounts.doubao.com/passport/web/get_qrcode/?next=https%3A%2F%2Fwww.doubao.com&biz_aid=711126&tpl_id=7704906913376455930&passport_jssdk_version=4.4.6&passport_jssdk_type=normal&is_from_ttaccountsdk=1&aid=497858&language=zh&account_app_language=zh-CN&ts=1797163200&p_ca=4.0.26&p_ca_real=1.0.0.1077&fp=verify_mxm7u8t2_AJggXxfm_71Pf_4elS_8jFl_iGPSDdycsQpY&verifyFp=verify_mxm7u8t2_AJggXxfm_71Pf_4elS_8jFl_iGPSDdycsQpY&multi_login=1&account_sdk_source=web&account_sdk_source_info=7e276d64776172647760466a6b66707777606b667c273f30292772606761776c736077273f717770602927666d776a686061776c736077273f63646976602927766d60696961776c736077273f63646976602927756970626c6b76273f3029276c6b6b60774d606c626d71273f3c353529276c6b6b6077526c61716d273f3431313529276a707160774d606c626d71273f3c353529276a70716077526c61716d273f3431313529277260676269273f7e2773606b616a77273f27426a6a626960254c6b662b252d426a6a6269602c27292777606b6160776077273f27444b424940252d426a6a62696029255370696e646b25342b362b35252d56726c6371566d64616077254160736c6660252d5670677f60776a2c252d357d35353535463541402c2c292556726c6371566d646160772561776c7360772c277829276470716a6864716c6a6b273f7e2776273f27353735353535353527292766273f273535353527292775273f27343535353535352729277634273f2734353435353535352729276634273f27353534342729277534273f273427782927756077636a7768646b6660273f7e27716c68604a776c626c6b273f34323c32343d3d3d30353737322b342927707660614f564d606475566c7f60273f313332353d30303d29276b64736c6264716c6a6b516c686c6b62273f7e276160666a616061476a617c566c7f60273f36313d3c3d2927606b71777c517c7560273f276b64736c6264716c6a6b2729276c6b6c716c64716a77517c7560273f276b64736c6264716c6a6b2729276b646860273f276d717175763f2a2a6466666a706b71762b616a7067646a2b666a682a6470716d6a776c7f603a716d60686038696c626d7123696a66646960387f6d28464b2371606875696471605a6c6138323235313c35333c34363632333130303c36352376666a756038707660775a6c6b636a23666469696764666e5a6c6b636a38707660775a717c7560237760616c776066715a70776c386d717175762036442037432037437272722b717764602b666b20374376766a28666469696764666e2366696c606b715a6e607c38717c727060636266707f7c77626f6335236475755a6c613832343434373323767164716038607c4f7f5f52437c5c37626c4a6c4f7c5f5d436366373c3466684b69555148686668536e645d4f695c365763615d4f7655526d35614d477f4f514b474f514f424f514f4261373c7c647c30356668436949684b704f514f424f687d735f3769705d3647765c5d576867364f71555d4b7367423c636137536c4f6b576a5f52346955527d755f376d354f6b4b7367423c6361426d696752503c645257694c6c726c67523c6e5f564c334c68433461426d73666869335f564c764c68307367684b694c6f6a6c486f48375c7f536e4b5154715c7f507f5f6c35355f6f616e495162364b4140715c685c7c5f4166304837576d4a415c354c6c726c5f5d6d72645d4f69667c4c33485166304b7f40314a5166344841547f484d3523717764666e5a756477646876382032472037377760745a766a7077666020373720364436203746203737696a626c6b5a666d646b6b60692037372036442037376c61605a75696471636a7768203737203746203737696a626c6b5a75696471636a7768203737203644203737766a696a5a72606720373720324123607d7177645a696a626c6b5a6860716d6a6176382030472032472037376b646860203737203644203737204031204741204743204032203c3120443d2e515744402e20403d204731204433204030203d43204732204032203c3c204747204030204741203c302037372037462037377077692037372036442037376d71717576203644203743203743666a6b766a69602b606b71607775776c76602b717764602b666b203743696a626c6b20373720324120304127292777606b61607747696a666e6c6b62567164717076273f276b6a6b2867696a666e6c6b62272927766077736077516c686c6b62273f2766616b286664666d602960616260296a776c626c6b296c6b6b6077296761286061606b7d28766077736077286d646b6169602877607470607671272927627069605671647771273f276b6a6b602729276270696041707764716c6a6b273f276b6a6b60277878292767776a72766077273f7e2771273f2730343234303d3d3d34323c3234272927676c715a75776a716a666a69273f27272927676c715a6d6069756077273f63646976607878&biz_trace_id=c89b3f14&device_platform=web&flow_sso_version=3.49.1&flow_sso_platform=web&device_id=&os_type=2&terminal_type=2&sign=bf5707c03af3a8c094eb265f32acd671750dec705f9cfa1a48cd71ec79965a24&qs=6466666a706b715a6475755a69646b6270646260296466666a706b715a76616e5a766a70776660296466666a706b715a76616e5a766a707766605a6c6b636a29646c6129676c7f5a646c6129676c7f5a71776466605a6c61296160736c66605a6c61296160736c66605a75696471636a77682963696a725a76766a5a75696471636a77682963696a725a76766a5a736077766c6a6b&a_bogus=EfsRhH7wEq%2FjFd%2FtYKaHySF5j%2FKArTSjrMixRLFRSqYJLh0O-OlAmw9ucPqvsKfJxSkhieVHQVMrbdDONS5t5IrkumpvuZJyDTVcVwvLgqi6bzisLrjhCu0zLwsFW5sL-Anvil6R14FqI2c3DZckAMFe7%2FFr4YvZFHxbkkWNt3WvIORaL2OVCy82PhecQRo44f%3D%3D",
+      "status": 200,
+      "type": "xhr",
+      "method": "GET",
+      "body": "{\"data\":{\"app_name\":\"\",\"captcha\":\"\",\"copywriting\":\"{\\\"desc\\\":\\\"为保障账号安全，请使用[color=red]「抖音 APP」[/]扫码验证，以确保为本人操作\\\",\\\"page_title\\\":\\\"身份验证\\\",\\\"title\\\":\\\"请使用已登录账号的设备扫码\\\"}\",\"desc_url\":\"\",\"description\":\"\",\"error_code\":0,\"expire_time\":1797188911,\"is_frontier\":false,\"qrcode\":\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAgAAAAIACAIAAAB7GkOtAAAKKklEQVR4nOzdMa7jxhZF0a8PzX/K7UAPDQcO7CJ8dV17raSjhkiKehsVnfevX7/+B0DP/799AQB8x/vzz+v1+vaVtCw/eB28D2d3dN+Ld/AcPISP+57DZp/vyAkAIEoAAKIEACBKAACiBAAgSgAAogQAIEoAAKIEACBKAACiBAAgSgAAogQAIEoAAKIEACBKAACiBAAg6v3kPy+ftRqzecno7NrGvtn79rPGLm/sO9r8wP0J+jj+jpwAAKIEACBKAACiBAAgSgAAogQAIEoAAKIEACBKAACiBAAgSgAAogQAIEoAAKIEACBKAACiBAAgSgAAoh4tgp0xMHRs7NEdfNDyRzc2PXbfUNfyb/aAP0G/OQEARAkAQJQAAEQJAECUAABECQBAlAAARAkAQJQAAEQJAECUAABECQBAlAAARAkAQJQAAEQJAEDUFwZhmLR8n+Tg8s7uaPMGyH3LM/dtyNzKCQAgSgAAogQAIEoAAKIEACBKAACiBAAgSgAAogQAIEoAAKIEACBKAACiBAAgSgAAogQAIEoAAKIEACDKIhgJBxtVZ0NdY/tZhrp4zgkAIEoAAKIEACBKAACiBAAgSgAAogQAIEoAAKIEACBKAACiBAAgSgAAogQAIEoAAKIEACBKAACivjAIY5WC3zavmox90NnyzH3PYcx9d3TMCQAgSgAAogQAIEoAAKIEACBKAACiBAAgSgAAogQAIEoAAKIEACBKAACiBAAgSgAAogQAIEoAAKIEACDq0SLY2ZIR+40NdY29QpvvyAcd8yfoIScAgCgBAIgSAIAoAQCIEgCAKAEAiBIAgCgBAIgSAIAoAQCIEgCAKAEAiBIAgCgBAIgSAIAoAQCI+hmEGRtw4FZn0xxevGP3Pbr77mg/JwCAKAEAiBIAgCgBAIgSAIAoAQCIEgCAKAEAiBIAgCgBAIgSAIAoAQCIEgCAKAEAiBIAgCgBAIgSAICo12eFZ3LO6eyzLjM2frR8qOvg8pbvRo293gfP4b6X4T7Dr7cTAECUAABECQBAlAAARAkAQJQAAEQJAECUAABECQBAlAAARAkAQJQAAEQJAECUAABECQBAlAAARL2f/Ofl+xL3uW8xY2zVZMzYHY09h/tGew4sv6Pj78gJACBKAACiBAAgSgAAogQAIEoAAKI"
+    },
+    {
+      "url": "https://verify.snssdk.com/captcha/reportFrontend",
+      "status": 200,
+      "type": "xhr",
+      "method": "POST",
+      "body": "{\"code\":200,\"data\":null,\"message\":\"\"}"
+    },
+    {
+      "url": "https://vcs.snssdk.com/vc/setting",
+      "status": 200,
+      "type": "xhr",
+      "method": "POST",
+      "body": "{\"common\":{\"period\":5400000,\"alpha\":\"0.5\",\"retry_count\":3,\"retry_interval\":2000,\"rgb\":\"000000\",\"skip_launch\":0,\"use_jsb_request\":0,\"pre_create\":0,\"request_encrypt\":0,\"host\":{\"cn\":\"https://vcs.zijieapi.com/\",\"in\":\"\",\"sg\":\"https://vcs-sg.byteoversea.com/\",\"va\":\"https://vcs-va.byteoversea.com/\"},\"back_up_host\":{\"cn\":\"https://vcs.zijieapi.com/\",\"in\":\"\",\"sg\":\"https://vcs-sg.tiktokv.com/\",\"va\":\"https://vcs-va.tiktokv.com/\"},\"use_native_report\":0,\"use_dialog_size_v2\":1,\"ratio\":0,\"verify_use_dialog_v2\":0,\"identity_use_dialog_v2\":0,\"h5_load_retry_enable\":0,\"h5_load_timeout\":8000,\"verify_cancellable\":0,\"use_cache\":1,\"h5_verify_acc_switch\":1,\"h5_verify_gyro_switch\":1,\"sensor_update_interval\":0.05,\"sensor_max_num\":1200,\"popup_url\":{\"cn\":\"https://rmc.bytedance.com/verifycenter/normal-popup\"}},\"period\":0,\"qa\":{\"url\":{\"cn\":\"https://unpkg.byted-static.com/byted/secsdk-qa/1.2.8/build/index.html\",\"sg\":\"\",\"va\":\"\"},\"host\":{\"cn\":\"https://rc.zijieapi.com\",\"sg\":\"\",\"va\":\"\"},\"back_up_host\":{\"cn\":\"\",\"va\":\"\",\"sg\":\"\",\"boe\":\"\",\"in\":\"\"},\"js\":{},\"width\":300,\"height\":318},\"sms\":{\"url\":{\"cn\":\"https://unpkg.byted-static.com/byted/secsdk-mobile-original/1.9.10/build/index.html\",\"sg\":\"\",\"va\":\"\"},\"host\":{\"cn\":\"https://rc.zijieapi.com\",\"sg\":\"\",\"va\":\"\"},\"back_up_host\":{\"cn\":\"\",\"va\":\"\",\"sg\":\"\",\"boe\":\"\",\"in\":\"\"},\"js\":{\"cn\":\"https://unpkg.byted-static.com/byted/secsdk-mobile-original/1.9.10/build/index.js\",\"sg\":\"\",\"va\":\"\"},\"width\":0,\"height\":0},\"self_unpunish\":{\"url\":{\"cn\":\"https://unpkg.byted-static.com/byted/secsdk"
+    },
+    {
+      "url": "https://lf-cdn-tos.bytescm.com/obj/rc-verifycenter/verifycenter/1.0.0.445/index.js",
+      "status": 200,
+      "type": "xhr",
+      "method": "GET",
+      "body": "!function(e,t){\"object\"==typeof exports&&\"undefined\"!=typeof module?t(exports):\"function\"==typeof define&&false?define([\"exports\"],t):t((e=\"undefined\"!=typeof globalThis?globalThis:e||self).verifyCenter={})}(this,function(e){\"use strict\";var t=\"undefined\"!=typeof globalThis?globalThis:\"undefined\"!=typeof window?window:\"undefined\"!=typeof global?global:\"undefined\"!=typeof self?self:{};var n={exports:{}};!function(e){e.exports=function(){function e(e){var t=typeof e;return null!==e&&(\"object\"===t||\"function\"===t)}function n(e){return\"function\"==typeof e}var o=Array.isArray?Array.isArray:function(e){return\"[object Array]\"===Object.prototype.toString.call(e)},i=0,r=void 0,s=void 0,a=function(e,t){b[i]=e,b[i+1]=t,2===(i+=2)&&(s?s(w):O())};function c(e){s=e}function l(e){a=e}var d=\"undefined\"!=typeof window?window:void 0,u=d||{},p=u.MutationObserver||u.WebKitMutationObserver,f=\"undefined\"==typeof self&&\"undefined\"!=typeof process&&\"[object process]\"==={}.toString.call(process),h=\"undefined\"!=typeof Uint8ClampedArray&&\"undefined\"!=typeof importScripts&&\"undefined\"!=typeof MessageChannel;function v(){return function(){return process.nextTick(w)}}function m(){return void 0!==r?function(){r(w)}:_()}function y(){var e=0,t=new p(w),n=document.createTextNode(\"\");return t.observe(n,{characterData:!0}),function(){n.data=e=++e%2}}function g(){var e=new MessageChannel;return e.port1.onmessage=w,function(){return e.port2.postMessage(0)}}function _(){var e=setTimeout;return function(){return e("
+    },
+    {
+      "url": "https://verify.snssdk.com/captcha/reportFrontend",
+      "status": 200,
+      "type": "xhr",
+      "method": "POST",
+      "body": "{\"code\":200,\"data\":null,\"message\":\"\"}"
+    },
+    {
+      "url": "https://verify.snssdk.com/captcha/reportFrontend",
+      "status": 200,
+      "type": "xhr",
+      "method": "POST",
+      "body": "{\"code\":200,\"data\":null,\"message\":\"\"}"
+    },
+    {
+      "url": "https://mcs.doubao.com/list",
+      "status": 200,
+      "type": "fetch",
+      "method": "POST",
+      "body": "{\"e\":0,\"sc\":4,\"tc\":4,\"web_sdk_control\":{\"block_event\":[],\"log_settings_update_time\":0}}"
+    },
+    {
+      "url": "https://mcs.doubao.com/webid?aid=944574&sdk_version=5.3.8&device_platform=web",
+      "status": 200,
+      "type": "xhr",
+      "method": "POST",
+      "body": "{\"e\":0,\"web_id\":\"7718867298492270116\"}"
+    },
+    {
+      "url": "https://mcs.doubao.com/list",
+      "status": 200,
+      "type": "xhr",
+      "method": "POST",
+      "body": "{\"e\":0,\"sc\":4,\"tc\":4,\"web_sdk_control\":{\"block_event\":[],\"log_settings_update_time\":0}}"
+    },
+    {
+      "url": "https://slardar-bd.feishu.cn/monitor_web/settings/browser-settings?bid=IAM&store=1",
+      "status": 200,
+      "type": "xhr",
+      "method": "GET",
+      "body": "{\"data\":{\"sample\":{\"sample_rate\":1,\"include_users\":[],\"sample_granularity\":\"session\",\"rules\":[{\"name\":\"js_error\",\"enable\":true,\"sample_rate\":1,\"conditional_sample_rules\":[]},{\"name\":\"http\",\"enable\":true,\"sample_rate\":1,\"conditional_sample_rules\":[{\"sample_rate\":0,\"filter\":{\"type\":\"and\",\"children\":[{\"type\":\"rule\",\"field\":\"payload.request.url\",\"op\":\"regex\",\"values\":[\"mcs-bd.feishu.cn\"]}]}}]},{\"name\":\"performance\",\"enable\":true,\"sample_rate\":1,\"conditional_sample_rules\":[]},{\"name\":\"resource_error\",\"enable\":true,\"sample_rate\":1,\"conditional_sample_rules\":[]},{\"name\":\"resource\",\"enable\":true,\"sample_rate\":0.1,\"conditional_sample_rules\":[]},{\"name\":\"custom\",\"enable\":true,\"sample_rate\":1,\"conditional_sample_rules\":[{\"sample_rate\":0.001,\"filter\":{\"type\":\"and\",\"children\":[{\"type\":\"rule\",\"field\":\"payload.name\",\"op\":\"regex\",\"groupKey\":\"\",\"values\":[\"server_render|server_redirect\"]}]}},{\"sample_rate\":0.0001,\"filter\":{\"type\":\"and\",\"children\":[{\"type\":\"rule\",\"field\":\"payload.name\",\"op\":\"eq\",\"groupKey\":\"\",\"values\":[\"server_redirect\"]}]}},{\"sample_rate\":0,\"filter\":{\"type\":\"and\",\"children\":[{\"type\":\"rule\",\"field\":\"payload.name\",\"op\":\"eq\",\"groupKey\":\"\",\"values\":[\"redirect_url_encode_twice\"]}]}},{\"sample_rate\":0.0001,\"filter\":{\"type\":\"and\",\"children\":[{\"type\":\"rule\",\"field\":\"payload.name\",\"op\":\"eq\",\"groupKey\":\"\",\"values\":[\"b_success_request\"]}]}}]},{\"name\":\"performance_timing\",\"enable\":true,\"sample_rate\":1,\"conditional_sample_rules\":[]},{\"name\":\"performance_longtask\",\"enable\":true,\"sample_rate\""
+    },
+    {
+      "url": "https://mcs.doubao.com/list?aid=944574&sdk_version=5.3.8&device_platform=web",
+      "status": 200,
+      "type": "xhr",
+      "method": "POST",
+      "body": "{\"e\":0,\"sc\":1,\"tc\":1,\"web_sdk_control\":{\"block_event\":[],\"log_settings_update_time\":0}}"
+    },
+    {
+      "url": "https://accounts.doubao.com/passport/web/check_qrconnect/?next=https%3A%2F%2Fwww.doubao.com&token=ebd0b094f4bd7e956a4072a8fc3aaf90_lf&passport_jssdk_version=4.4.6&passport_jssdk_type=normal&is_from_ttaccountsdk=1&aid=497858&language=zh&account_app_language=zh-CN&ts=1797163200&p_ca=4.0.26&p_ca_real=1.0.0.1077&fp=verify_mxm7u8t2_AJggXxfm_71Pf_4elS_8jFl_iGPSDdycsQpY&verifyFp=verify_mxm7u8t2_AJggXxfm_71Pf_4elS_8jFl_iGPSDdycsQpY&multi_login=1&account_sdk_source=web&account_sdk_source_info=7e276d64776172647760466a6b66707777606b667c273f30292772606761776c736077273f717770602927666d776a686061776c736077273f63646976602927766d60696961776c736077273f63646976602927756970626c6b76273f3029276c6b6b60774d606c626d71273f3c353529276c6b6b6077526c61716d273f3431313529276a707160774d606c626d71273f3c353529276a70716077526c61716d273f3431313529277260676269273f7e2773606b616a77273f27426a6a626960254c6b662b252d426a6a6269602c27292777606b6160776077273f27444b424940252d426a6a62696029255370696e646b25342b362b35252d56726c6371566d64616077254160736c6660252d5670677f60776a2c252d357d35353535463541402c2c292556726c6371566d646160772561776c7360772c277829276470716a6864716c6a6b273f7e2776273f27353735353535353527292766273f273535353527292775273f27343535353535352729277634273f2734353435353535352729276634273f27353534342729277534273f273427782927756077636a7768646b6660273f7e27716c68604a776c626c6b273f34323c32343d3d3d30353737322b342927707660614f564d606475566c7f60273f313332353d30303d29276b64736c6264716c6a6b516c686c6b62273f7e276160666a616061476a617c566c7f60273f36313d3c3d2927606b71777c517c7560273f276b64736c6264716c6a6b2729276c6b6c716c64716a77517c7560273f276b64736c6264716c6a6b2729276b646860273f276d717175763f2a2a6466666a706b71762b616a7067646a2b666a682a6470716d6a776c7f603a716d60686038696c626d7123696a66646960387f6d28464b2371606875696471605a6c6138323235313c35333c34363632333130303c36352376666a756038707660775a6c6b636a23666469696764666e5a6c6b636a38707660775a717c7560237760616c776066715a70776c386d717175762036442037432037437272722b717764602b666b20374376766a28666469696764666e2366696c606b715a6e607c38717c727060636266707f7c77626f6335236475755a6c613832343434373323767164716038607c4f7f5f52437c5c37626c4a6c4f7c5f5d436366373c3466684b69555148686668536e645d4f695c365763615d4f7655526d35614d477f4f514b474f514f424f514f4261373c7c647c30356668436949684b704f514f424f687d735f3769705d3647765c5d576867364f71555d4b7367423c636137536c4f6b576a5f52346955527d755f376d354f6b4b7367423c6361426d696752503c645257694c6c726c67523c6e5f564c334c68433461426d73666869335f564c764c68307367684b694c6f6a6c486f48375c7f536e4b5154715c7f507f5f6c35355f6f616e495162364b4140715c685c7c5f4166304837576d4a415c354c6c726c5f5d6d72645d4f69667c4c33485166304b7f40314a5166344841547f484d3523717764666e5a756477646876382032472037377760745a766a7077666020373720364436203746203737696a626c6b5a666d646b6b60692037372036442037376c61605a75696471636a7768203737203746203737696a626c6b5a75696471636a7768203737203644203737766a696a5a72606720373720324123607d7177645a696a626c6b5a6860716d6a6176382030472032472037376b646860203737203644203737204031204741204743204032203c3120443d2e515744402e20403d204731204433204030203d43204732204032203c3c204747204030204741203c302037372037462037377077692037372036442037376d71717576203644203743203743666a6b766a69602b606b71607775776c76602b717764602b666b203743696a626c6b20373720324120304127292777606b61607747696a666e6c6b62567164717076273f276b6a6b2867696a666e6c6b62272927766077736077516c686c6b62273f2766616b286664666d602960616260296a776c626c6b296c6b6b6077296761286061606b7d28766077736077286d646b6169602877607470607671272927627069605671647771273f276b6a6b602729276270696041707764716c6a6b273f276b6a6b60277878292767776a72766077273f7e2771273f2730343234303d3d3d34323c3234272927676c715a75776a716a666a69273f27272927676c715a6d6069756077273f63646976607878&biz_trace_id=c89b3f14&device_platform=web&flow_sso_version=3.49.1&flow_sso_platform=web&device_id=&os_type=2&terminal_type=2&sign=34dd9ba799290f7b13c7ffbdd6be89d86a84481362e8197c5af46bcbff2234d6&qs=6466666a706b715a6475755a69646b6270646260296466666a706b715a76616e5a766a70776660296466666a706b715a76616e5a766a707766605a6c6b636a29646c6129676c7f5a71776466605a6c61296160736c66605a6c61296160736c66605a75696471636a77682963696a725a76766a5a75696471636a77682963696a725a76766a5a736077766c6a6b296375&a_bogus=Y6s5DHX7xqWfCdKGucrrytCRAK8MrPSj9FTxSrIRtouWyqlcCC1AmucucPiDsujJxushi93HBV8KbdDONu4z5l9pwmpkS%2FsSgTV9VzsL8qwXY0isDrbkCw8zuwsKWRTLe%2FnUiAX5U4z92gc3D1cwA%2FOtS%2FzxsmJZMqO6ksUNC3Wk2mYaDdOVCysgiheP-G91sa6%3D",
+      "status": 200,
+      "type": "xhr",
+      "method": "GET",
+      "body": "{\"data\":{\"captcha\":\"\",\"desc_url\":\"\",\"description\":\"\",\"error_code\":0,\"extra\":\"\",\"scan_app_id\":0,\"status\":\"new\"},\"message\":\"success\"}"
+    },
+    {
+      "url": "https://slardar-bd.feishu.cn/monitor_browser/collect/batch/?biz_id=IAM",
+      "status": 204,
+      "type": "xhr",
+      "method": "POST",
+      "body": ""
+    },
+    {
+      "url": "https://opt.doubao.com/monitor_browser/collect/batch/?biz_id=flow_web",
+      "status": 204,
+      "type": "xhr",
+      "method": "POST",
+      "body": ""
+    },
+    {
+      "url": "https://accounts.doubao.com/passport/web/check_qrconnect/?next=https%3A%2F%2Fwww.doubao.com&token=ebd0b094f4bd7e956a4072a8fc3aaf90_lf&passport_jssdk_version=4.4.6&passport_jssdk_type=normal&is_from_ttaccountsdk=1&aid=497858&language=zh&account_app_language=zh-CN&ts=1797163200&p_ca=4.0.26&p_ca_real=1.0.0.1077&fp=verify_mxm7u8t2_AJggXxfm_71Pf_4elS_8jFl_iGPSDdycsQpY&verifyFp=verify_mxm7u8t2_AJggXxfm_71Pf_4elS_8jFl_iGPSDdycsQpY&multi_login=1&account_sdk_source=web&account_sdk_source_info=7e276d64776172647760466a6b66707777606b667c273f30292772606761776c736077273f717770602927666d776a686061776c736077273f63646976602927766d60696961776c736077273f63646976602927756970626c6b76273f3029276c6b6b60774d606c626d71273f3c353529276c6b6b6077526c61716d273f3431313529276a707160774d606c626d71273f3c353529276a70716077526c61716d273f3431313529277260676269273f7e2773606b616a77273f27426a6a626960254c6b662b252d426a6a6269602c27292777606b6160776077273f27444b424940252d426a6a62696029255370696e646b25342b362b35252d56726c6371566d64616077254160736c6660252d5670677f60776a2c252d357d35353535463541402c2c292556726c6371566d646160772561776c7360772c277829276470716a6864716c6a6b273f7e2776273f27353735353535353527292766273f273535353527292775273f27343535353535352729277634273f2734353435353535352729276634273f27353534342729277534273f273427782927756077636a7768646b6660273f7e27716c68604a776c626c6b273f34323c32343d3d3d30353737322b342927707660614f564d606475566c7f60273f313332353d30303d29276b64736c6264716c6a6b516c686c6b62273f7e276160666a616061476a617c566c7f60273f36313d3c3d2927606b71777c517c7560273f276b64736c6264716c6a6b2729276c6b6c716c64716a77517c7560273f276b64736c6264716c6a6b2729276b646860273f276d717175763f2a2a6466666a706b71762b616a7067646a2b666a682a6470716d6a776c7f603a716d60686038696c626d7123696a66646960387f6d28464b2371606875696471605a6c6138323235313c35333c34363632333130303c36352376666a756038707660775a6c6b636a23666469696764666e5a6c6b636a38707660775a717c7560237760616c776066715a70776c386d717175762036442037432037437272722b717764602b666b20374376766a28666469696764666e2366696c606b715a6e607c38717c727060636266707f7c77626f6335236475755a6c613832343434373323767164716038607c4f7f5f52437c5c37626c4a6c4f7c5f5d436366373c3466684b69555148686668536e645d4f695c365763615d4f7655526d35614d477f4f514b474f514f424f514f4261373c7c647c30356668436949684b704f514f424f687d735f3769705d3647765c5d576867364f71555d4b7367423c636137536c4f6b576a5f52346955527d755f376d354f6b4b7367423c6361426d696752503c645257694c6c726c67523c6e5f564c334c68433461426d73666869335f564c764c68307367684b694c6f6a6c486f48375c7f536e4b5154715c7f507f5f6c35355f6f616e495162364b4140715c685c7c5f4166304837576d4a415c354c6c726c5f5d6d72645d4f69667c4c33485166304b7f40314a5166344841547f484d3523717764666e5a756477646876382032472037377760745a766a7077666020373720364436203746203737696a626c6b5a666d646b6b60692037372036442037376c61605a75696471636a7768203737203746203737696a626c6b5a75696471636a7768203737203644203737766a696a5a72606720373720324123607d7177645a696a626c6b5a6860716d6a6176382030472032472037376b646860203737203644203737204031204741204743204032203c3120443d2e515744402e20403d204731204433204030203d43204732204032203c3c204747204030204741203c302037372037462037377077692037372036442037376d71717576203644203743203743666a6b766a69602b606b71607775776c76602b717764602b666b203743696a626c6b20373720324120304127292777606b61607747696a666e6c6b62567164717076273f276b6a6b2867696a666e6c6b62272927766077736077516c686c6b62273f2766616b286664666d602960616260296a776c626c6b296c6b6b6077296761286061606b7d28766077736077286d646b6169602877607470607671272927627069605671647771273f276b6a6b602729276270696041707764716c6a6b273f276b6a6b60277878292767776a72766077273f7e2771273f2730343234303d3d3d34323c3234272927676c715a75776a716a666a69273f27272927676c715a6d6069756077273f63646976607878&biz_trace_id=c89b3f14&device_platform=web&flow_sso_version=3.49.1&flow_sso_platform=web&device_id=&os_type=2&terminal_type=2&sign=34dd9ba799290f7b13c7ffbdd6be89d86a84481362e8197c5af46bcbff2234d6&qs=6466666a706b715a6475755a69646b6270646260296466666a706b715a76616e5a766a70776660296466666a706b715a76616e5a766a707766605a6c6b636a29646c6129676c7f5a71776466605a6c61296160736c66605a6c61296160736c66605a75696471636a77682963696a725a76766a5a75696471636a77682963696a725a76766a5a736077766c6a6b296375&a_bogus=xXsjDw6jQdRnKVKSmCr3yCMRDeSANP8jVeTKSrIReoKWyqlcXO198weKGPNk4ujJdbkTiH37BV8KYxDOpS4z51nkqmpfuuXWgT5IVw0o0qwgbMksgrbTCu0FqwBKWb4Ll5nUiI65X4zoI253E3nzA%2FFe9%2FFxsQiZFrOSkDWiH3WDIQYaLVO5Cy02xhtPmPxvsru%3D",
+      "status": 200,
+      "type": "xhr",
+      "method": "GET",
+      "body": "{\"data\":{\"captcha\":\"\",\"desc_url\":\"\",\"description\":\"\",\"error_code\":0,\"extra\":\"\",\"scan_app_id\":0,\"status\":\"new\"},\"message\":\"success\"}"
+    },
+    {
+      "url": "https://accounts.doubao.com/passport/web/check_qrconnect/?next=https%3A%2F%2Fwww.doubao.com&token=ebd0b094f4bd7e956a4072a8fc3aaf90_lf&passport_jssdk_version=4.4.6&passport_jssdk_type=normal&is_from_ttaccountsdk=1&aid=497858&language=zh&account_app_language=zh-CN&ts=1797163200&p_ca=4.0.26&p_ca_real=1.0.0.1077&fp=verify_mxm7u8t2_AJggXxfm_71Pf_4elS_8jFl_iGPSDdycsQpY&verifyFp=verify_mxm7u8t2_AJggXxfm_71Pf_4elS_8jFl_iGPSDdycsQpY&multi_login=1&account_sdk_source=web&account_sdk_source_info=7e276d64776172647760466a6b66707777606b667c273f30292772606761776c736077273f717770602927666d776a686061776c736077273f63646976602927766d60696961776c736077273f63646976602927756970626c6b76273f3029276c6b6b60774d606c626d71273f3c353529276c6b6b6077526c61716d273f3431313529276a707160774d606c626d71273f3c353529276a70716077526c61716d273f3431313529277260676269273f7e2773606b616a77273f27426a6a626960254c6b662b252d426a6a6269602c27292777606b6160776077273f27444b424940252d426a6a62696029255370696e646b25342b362b35252d56726c6371566d64616077254160736c6660252d5670677f60776a2c252d357d35353535463541402c2c292556726c6371566d646160772561776c7360772c277829276470716a6864716c6a6b273f7e2776273f27353735353535353527292766273f273535353527292775273f27343535353535352729277634273f2734353435353535352729276634273f27353534342729277534273f273427782927756077636a7768646b6660273f7e27716c68604a776c626c6b273f34323c32343d3d3d30353737322b342927707660614f564d606475566c7f60273f313332353d30303d29276b64736c6264716c6a6b516c686c6b62273f7e276160666a616061476a617c566c7f60273f36313d3c3d2927606b71777c517c7560273f276b64736c6264716c6a6b2729276c6b6c716c64716a77517c7560273f276b64736c6264716c6a6b2729276b646860273f276d717175763f2a2a6466666a706b71762b616a7067646a2b666a682a6470716d6a776c7f603a716d60686038696c626d7123696a66646960387f6d28464b2371606875696471605a6c6138323235313c35333c34363632333130303c36352376666a756038707660775a6c6b636a23666469696764666e5a6c6b636a38707660775a717c7560237760616c776066715a70776c386d717175762036442037432037437272722b717764602b666b20374376766a28666469696764666e2366696c606b715a6e607c38717c727060636266707f7c77626f6335236475755a6c613832343434373323767164716038607c4f7f5f52437c5c37626c4a6c4f7c5f5d436366373c3466684b69555148686668536e645d4f695c365763615d4f7655526d35614d477f4f514b474f514f424f514f4261373c7c647c30356668436949684b704f514f424f687d735f3769705d3647765c5d576867364f71555d4b7367423c636137536c4f6b576a5f52346955527d755f376d354f6b4b7367423c6361426d696752503c645257694c6c726c67523c6e5f564c334c68433461426d73666869335f564c764c68307367684b694c6f6a6c486f48375c7f536e4b5154715c7f507f5f6c35355f6f616e495162364b4140715c685c7c5f4166304837576d4a415c354c6c726c5f5d6d72645d4f69667c4c33485166304b7f40314a5166344841547f484d3523717764666e5a756477646876382032472037377760745a766a7077666020373720364436203746203737696a626c6b5a666d646b6b60692037372036442037376c61605a75696471636a7768203737203746203737696a626c6b5a75696471636a7768203737203644203737766a696a5a72606720373720324123607d7177645a696a626c6b5a6860716d6a6176382030472032472037376b646860203737203644203737204031204741204743204032203c3120443d2e515744402e20403d204731204433204030203d43204732204032203c3c204747204030204741203c302037372037462037377077692037372036442037376d71717576203644203743203743666a6b766a69602b606b71607775776c76602b717764602b666b203743696a626c6b20373720324120304127292777606b61607747696a666e6c6b62567164717076273f276b6a6b2867696a666e6c6b62272927766077736077516c686c6b62273f2766616b286664666d602960616260296a776c626c6b296c6b6b6077296761286061606b7d28766077736077286d646b6169602877607470607671272927627069605671647771273f276b6a6b602729276270696041707764716c6a6b273f276b6a6b60277878292767776a72766077273f7e2771273f2730343234303d3d3d34323c3234272927676c715a75776a716a666a69273f27272927676c715a6d6069756077273f63646976607878&biz_trace_id=c89b3f14&device_platform=web&flow_sso_version=3.49.1&flow_sso_platform=web&device_id=&os_type=2&terminal_type=2&sign=34dd9ba799290f7b13c7ffbdd6be89d86a84481362e8197c5af46bcbff2234d6&qs=6466666a706b715a6475755a69646b6270646260296466666a706b715a76616e5a766a70776660296466666a706b715a76616e5a766a707766605a6c6b636a29646c6129676c7f5a71776466605a6c61296160736c66605a6c61296160736c66605a75696471636a77682963696a725a76766a5a75696471636a77682963696a725a76766a5a736077766c6a6b296375&a_bogus=QjsfhF7yxN%2FRcdFbmca-yeAR8M8MrPWjVaTQScVRyoK8ywMcyOlc8weurPND4ujJ2YsziCIHmV8FbdEOqYvs5A9pKmpDuOvSgzVcVz8ohqqhYzvsLrj0Cz0zqwBeW54L-AcUi16RW4zH2LO3E3niAMKe7%2FzrsQiZFHx6ksUNt3AvIOmagVOVC7m2ihtY54KVscg%3D",
+      "status": 200,
+      "type": "xhr",
+      "method": "GET",
+      "body": "{\"data\":{\"captcha\":\"\",\"desc_url\":\"\",\"description\":\"\",\"error_code\":0,\"extra\":\"\",\"scan_app_id\":0,\"status\":\"new\"},\"message\":\"success\"}"
+    },
+    {
+      "url": "https://accounts.doubao.com/passport/web/check_qrconnect/?next=https%3A%2F%2Fwww.doubao.com&token=ebd0b094f4bd7e956a4072a8fc3aaf90_lf&passport_jssdk_version=4.4.6&passport_jssdk_type=normal&is_from_ttaccountsdk=1&aid=497858&language=zh&account_app_language=zh-CN&ts=1797163200&p_ca=4.0.26&p_ca_real=1.0.0.1077&fp=verify_mxm7u8t2_AJggXxfm_71Pf_4elS_8jFl_iGPSDdycsQpY&verifyFp=verify_mxm7u8t2_AJggXxfm_71Pf_4elS_8jFl_iGPSDdycsQpY&multi_login=1&account_sdk_source=web&account_sdk_source_info=7e276d64776172647760466a6b66707777606b667c273f30292772606761776c736077273f717770602927666d776a686061776c736077273f63646976602927766d60696961776c736077273f63646976602927756970626c6b76273f3029276c6b6b60774d606c626d71273f3c353529276c6b6b6077526c61716d273f3431313529276a707160774d606c626d71273f3c353529276a70716077526c61716d273f3431313529277260676269273f7e2773606b616a77273f27426a6a626960254c6b662b252d426a6a6269602c27292777606b6160776077273f27444b424940252d426a6a62696029255370696e646b25342b362b35252d56726c6371566d64616077254160736c6660252d5670677f60776a2c252d357d35353535463541402c2c292556726c6371566d646160772561776c7360772c277829276470716a6864716c6a6b273f7e2776273f27353735353535353527292766273f273535353527292775273f27343535353535352729277634273f2734353435353535352729276634273f27353534342729277534273f273427782927756077636a7768646b6660273f7e27716c68604a776c626c6b273f34323c32343d3d3d30353737322b342927707660614f564d606475566c7f60273f313332353d30303d29276b64736c6264716c6a6b516c686c6b62273f7e276160666a616061476a617c566c7f60273f36313d3c3d2927606b71777c517c7560273f276b64736c6264716c6a6b2729276c6b6c716c64716a77517c7560273f276b64736c6264716c6a6b2729276b646860273f276d717175763f2a2a6466666a706b71762b616a7067646a2b666a682a6470716d6a776c7f603a716d60686038696c626d7123696a66646960387f6d28464b2371606875696471605a6c6138323235313c35333c34363632333130303c36352376666a756038707660775a6c6b636a23666469696764666e5a6c6b636a38707660775a717c7560237760616c776066715a70776c386d717175762036442037432037437272722b717764602b666b20374376766a28666469696764666e2366696c606b715a6e607c38717c727060636266707f7c77626f6335236475755a6c613832343434373323767164716038607c4f7f5f52437c5c37626c4a6c4f7c5f5d436366373c3466684b69555148686668536e645d4f695c365763615d4f7655526d35614d477f4f514b474f514f424f514f4261373c7c647c30356668436949684b704f514f424f687d735f3769705d3647765c5d576867364f71555d4b7367423c636137536c4f6b576a5f52346955527d755f376d354f6b4b7367423c6361426d696752503c645257694c6c726c67523c6e5f564c334c68433461426d73666869335f564c764c68307367684b694c6f6a6c486f48375c7f536e4b5154715c7f507f5f6c35355f6f616e495162364b4140715c685c7c5f4166304837576d4a415c354c6c726c5f5d6d72645d4f69667c4c33485166304b7f40314a5166344841547f484d3523717764666e5a756477646876382032472037377760745a766a7077666020373720364436203746203737696a626c6b5a666d646b6b60692037372036442037376c61605a75696471636a7768203737203746203737696a626c6b5a75696471636a7768203737203644203737766a696a5a72606720373720324123607d7177645a696a626c6b5a6860716d6a6176382030472032472037376b646860203737203644203737204031204741204743204032203c3120443d2e515744402e20403d204731204433204030203d43204732204032203c3c204747204030204741203c302037372037462037377077692037372036442037376d71717576203644203743203743666a6b766a69602b606b71607775776c76602b717764602b666b203743696a626c6b20373720324120304127292777606b61607747696a666e6c6b62567164717076273f276b6a6b2867696a666e6c6b62272927766077736077516c686c6b62273f2766616b286664666d602960616260296a776c626c6b296c6b6b6077296761286061606b7d28766077736077286d646b6169602877607470607671272927627069605671647771273f276b6a6b602729276270696041707764716c6a6b273f276b6a6b60277878292767776a72766077273f7e2771273f2730343234303d3d3d34323c3234272927676c715a75776a716a666a69273f27272927676c715a6d6069756077273f63646976607878&biz_trace_id=c89b3f14&device_platform=web&flow_sso_version=3.49.1&flow_sso_platform=web&device_id=&os_type=2&terminal_type=2&sign=34dd9ba799290f7b13c7ffbdd6be89d86a84481362e8197c5af46bcbff2234d6&qs=6466666a706b715a6475755a69646b6270646260296466666a706b715a76616e5a766a70776660296466666a706b715a76616e5a766a707766605a6c6b636a29646c6129676c7f5a71776466605a6c61296160736c66605a6c61296160736c66605a75696471636a77682963696a725a76766a5a75696471636a77682963696a725a76766a5a736077766c6a6b296375&a_bogus=d74jDqXJd2QcCdKGmCalyeORHeblNTSjIaToSa35Sou0yZlc1c1V8yaKbPif4uDJoukkiC37sV%2FFYDjOZu4i5IrkomkDSq7SEt59VLvLMqi6bzvsEHjwCumzLwBFWcGLa%2FctiIvRl4Fq2gc3Epc0A%2FPeC%2FzrsOkZMNxykkUit3WD2QRagVxnCys2PheORO94Uf%3D%3D",
+      "status": 200,
+      "type": "xhr",
+      "method": "GET",
+      "body": "{\"data\":{\"captcha\":\"\",\"desc_url\":\"\",\"description\":\"\",\"error_code\":0,\"extra\":\"\",\"scan_app_id\":0,\"status\":\"new\"},\"message\":\"success\"}"
+    },
+    {
+      "url": "https://accounts.doubao.com/passport/web/check_qrconnect/?next=https%3A%2F%2Fwww.doubao.com&token=ebd0b094f4bd7e956a4072a8fc3aaf90_lf&passport_jssdk_version=4.4.6&passport_jssdk_type=normal&is_from_ttaccountsdk=1&aid=497858&language=zh&account_app_language=zh-CN&ts=1797163200&p_ca=4.0.26&p_ca_real=1.0.0.1077&fp=verify_mxm7u8t2_AJggXxfm_71Pf_4elS_8jFl_iGPSDdycsQpY&verifyFp=verify_mxm7u8t2_AJggXxfm_71Pf_4elS_8jFl_iGPSDdycsQpY&multi_login=1&account_sdk_source=web&account_sdk_source_info=7e276d64776172647760466a6b66707777606b667c273f30292772606761776c736077273f717770602927666d776a686061776c736077273f63646976602927766d60696961776c736077273f63646976602927756970626c6b76273f3029276c6b6b60774d606c626d71273f3c353529276c6b6b6077526c61716d273f3431313529276a707160774d606c626d71273f3c353529276a70716077526c61716d273f3431313529277260676269273f7e2773606b616a77273f27426a6a626960254c6b662b252d426a6a6269602c27292777606b6160776077273f27444b424940252d426a6a62696029255370696e646b25342b362b35252d56726c6371566d64616077254160736c6660252d5670677f60776a2c252d357d35353535463541402c2c292556726c6371566d646160772561776c7360772c277829276470716a6864716c6a6b273f7e2776273f27353735353535353527292766273f273535353527292775273f27343535353535352729277634273f2734353435353535352729276634273f27353534342729277534273f273427782927756077636a7768646b6660273f7e27716c68604a776c626c6b273f34323c32343d3d3d30353737322b342927707660614f564d606475566c7f60273f313332353d30303d29276b64736c6264716c6a6b516c686c6b62273f7e276160666a616061476a617c566c7f60273f36313d3c3d2927606b71777c517c7560273f276b64736c6264716c6a6b2729276c6b6c716c64716a77517c7560273f276b64736c6264716c6a6b2729276b646860273f276d717175763f2a2a6466666a706b71762b616a7067646a2b666a682a6470716d6a776c7f603a716d60686038696c626d7123696a66646960387f6d28464b2371606875696471605a6c6138323235313c35333c34363632333130303c36352376666a756038707660775a6c6b636a23666469696764666e5a6c6b636a38707660775a717c7560237760616c776066715a70776c386d717175762036442037432037437272722b717764602b666b20374376766a28666469696764666e2366696c606b715a6e607c38717c727060636266707f7c77626f6335236475755a6c613832343434373323767164716038607c4f7f5f52437c5c37626c4a6c4f7c5f5d436366373c3466684b69555148686668536e645d4f695c365763615d4f7655526d35614d477f4f514b474f514f424f514f4261373c7c647c30356668436949684b704f514f424f687d735f3769705d3647765c5d576867364f71555d4b7367423c636137536c4f6b576a5f52346955527d755f376d354f6b4b7367423c6361426d696752503c645257694c6c726c67523c6e5f564c334c68433461426d73666869335f564c764c68307367684b694c6f6a6c486f48375c7f536e4b5154715c7f507f5f6c35355f6f616e495162364b4140715c685c7c5f4166304837576d4a415c354c6c726c5f5d6d72645d4f69667c4c33485166304b7f40314a5166344841547f484d3523717764666e5a756477646876382032472037377760745a766a7077666020373720364436203746203737696a626c6b5a666d646b6b60692037372036442037376c61605a75696471636a7768203737203746203737696a626c6b5a75696471636a7768203737203644203737766a696a5a72606720373720324123607d7177645a696a626c6b5a6860716d6a6176382030472032472037376b646860203737203644203737204031204741204743204032203c3120443d2e515744402e20403d204731204433204030203d43204732204032203c3c204747204030204741203c302037372037462037377077692037372036442037376d71717576203644203743203743666a6b766a69602b606b71607775776c76602b717764602b666b203743696a626c6b20373720324120304127292777606b61607747696a666e6c6b62567164717076273f276b6a6b2867696a666e6c6b62272927766077736077516c686c6b62273f2766616b286664666d602960616260296a776c626c6b296c6b6b6077296761286061606b7d28766077736077286d646b6169602877607470607671272927627069605671647771273f276b6a6b602729276270696041707764716c6a6b273f276b6a6b60277878292767776a72766077273f7e2771273f2730343234303d3d3d34323c3234272927676c715a75776a716a666a69273f27272927676c715a6d6069756077273f63646976607878&biz_trace_id=c89b3f14&device_platform=web&flow_sso_version=3.49.1&flow_sso_platform=web&device_id=&os_type=2&terminal_type=2&sign=34dd9ba799290f7b13c7ffbdd6be89d86a84481362e8197c5af46bcbff2234d6&qs=6466666a706b715a6475755a69646b6270646260296466666a706b715a76616e5a766a70776660296466666a706b715a76616e5a766a707766605a6c6b636a29646c6129676c7f5a71776466605a6c61296160736c66605a6c61296160736c66605a75696471636a77682963696a725a76766a5a75696471636a77682963696a725a76766a5a736077766c6a6b296375&a_bogus=dfsRge6JEZAnedMSuKreyCCROMblrsSjIFTdSn1RyoKWyhMcnCl587auGPNDsKEJ2Ys0iC37pV%2FFbEjONSvi5ArpFmpfSiijDTVcVwvL8qiXY0vsEHbsCu8zzwseW5TL-5nJil65A4zHI253L1czAZOe9%2FFxsmvZFrOfksRie3Wk2ObagIx5CSmgThezQc24Uj%3D%3D",
+      "status": 200,
+      "type": "xhr",
+      "method": "GET",
+      "body": "{\"data\":{\"captcha\":\"\",\"desc_url\":\"\",\"description\":\"\",\"error_code\":0,\"extra\":\"\",\"scan_app_id\":0,\"status\":\"new\"},\"message\":\"success\"}"
+    },
+    {
+      "url": "https://accounts.doubao.com/passport/web/check_qrconnect/?next=https%3A%2F%2Fwww.doubao.com&token=ebd0b094f4bd7e956a4072a8fc3aaf90_lf&passport_jssdk_version=4.4.6&passport_jssdk_type=normal&is_from_ttaccountsdk=1&aid=497858&language=zh&account_app_language=zh-CN&ts=1797163200&p_ca=4.0.26&p_ca_real=1.0.0.1077&fp=verify_mxm7u8t2_AJggXxfm_71Pf_4elS_8jFl_iGPSDdycsQpY&verifyFp=verify_mxm7u8t2_AJggXxfm_71Pf_4elS_8jFl_iGPSDdycsQpY&multi_login=1&account_sdk_source=web&account_sdk_source_info=7e276d64776172647760466a6b66707777606b667c273f30292772606761776c736077273f717770602927666d776a686061776c736077273f63646976602927766d60696961776c736077273f63646976602927756970626c6b76273f3029276c6b6b60774d606c626d71273f3c353529276c6b6b6077526c61716d273f3431313529276a707160774d606c626d71273f3c353529276a70716077526c61716d273f3431313529277260676269273f7e2773606b616a77273f27426a6a626960254c6b662b252d426a6a6269602c27292777606b6160776077273f27444b424940252d426a6a62696029255370696e646b25342b362b35252d56726c6371566d64616077254160736c6660252d5670677f60776a2c252d357d35353535463541402c2c292556726c6371566d646160772561776c7360772c277829276470716a6864716c6a6b273f7e2776273f27353735353535353527292766273f273535353527292775273f27343535353535352729277634273f2734353435353535352729276634273f27353534342729277534273f273427782927756077636a7768646b6660273f7e27716c68604a776c626c6b273f34323c32343d3d3d30353737322b342927707660614f564d606475566c7f60273f313332353d30303d29276b64736c6264716c6a6b516c686c6b62273f7e276160666a616061476a617c566c7f60273f36313d3c3d2927606b71777c517c7560273f276b64736c6264716c6a6b2729276c6b6c716c64716a77517c7560273f276b64736c6264716c6a6b2729276b646860273f276d717175763f2a2a6466666a706b71762b616a7067646a2b666a682a6470716d6a776c7f603a716d60686038696c626d7123696a66646960387f6d28464b2371606875696471605a6c6138323235313c35333c34363632333130303c36352376666a756038707660775a6c6b636a23666469696764666e5a6c6b636a38707660775a717c7560237760616c776066715a70776c386d717175762036442037432037437272722b717764602b666b20374376766a28666469696764666e2366696c606b715a6e607c38717c727060636266707f7c77626f6335236475755a6c613832343434373323767164716038607c4f7f5f52437c5c37626c4a6c4f7c5f5d436366373c3466684b69555148686668536e645d4f695c365763615d4f7655526d35614d477f4f514b474f514f424f514f4261373c7c647c30356668436949684b704f514f424f687d735f3769705d3647765c5d576867364f71555d4b7367423c636137536c4f6b576a5f52346955527d755f376d354f6b4b7367423c6361426d696752503c645257694c6c726c67523c6e5f564c334c68433461426d73666869335f564c764c68307367684b694c6f6a6c486f48375c7f536e4b5154715c7f507f5f6c35355f6f616e495162364b4140715c685c7c5f4166304837576d4a415c354c6c726c5f5d6d72645d4f69667c4c33485166304b7f40314a5166344841547f484d3523717764666e5a756477646876382032472037377760745a766a7077666020373720364436203746203737696a626c6b5a666d646b6b60692037372036442037376c61605a75696471636a7768203737203746203737696a626c6b5a75696471636a7768203737203644203737766a696a5a72606720373720324123607d7177645a696a626c6b5a6860716d6a6176382030472032472037376b646860203737203644203737204031204741204743204032203c3120443d2e515744402e20403d204731204433204030203d43204732204032203c3c204747204030204741203c302037372037462037377077692037372036442037376d71717576203644203743203743666a6b766a69602b606b71607775776c76602b717764602b666b203743696a626c6b20373720324120304127292777606b61607747696a666e6c6b62567164717076273f276b6a6b2867696a666e6c6b62272927766077736077516c686c6b62273f2766616b286664666d602960616260296a776c626c6b296c6b6b6077296761286061606b7d28766077736077286d646b6169602877607470607671272927627069605671647771273f276b6a6b602729276270696041707764716c6a6b273f276b6a6b60277878292767776a72766077273f7e2771273f2730343234303d3d3d34323c3234272927676c715a75776a716a666a69273f27272927676c715a6d6069756077273f63646976607878&biz_trace_id=c89b3f14&device_platform=web&flow_sso_version=3.49.1&flow_sso_platform=web&device_id=&os_type=2&terminal_type=2&sign=34dd9ba799290f7b13c7ffbdd6be89d86a84481362e8197c5af46bcbff2234d6&qs=6466666a706b715a6475755a69646b6270646260296466666a706b715a76616e5a766a70776660296466666a706b715a76616e5a766a707766605a6c6b636a29646c6129676c7f5a71776466605a6c61296160736c66605a6c61296160736c66605a75696471636a77682963696a725a76766a5a75696471636a77682963696a725a76766a5a736077766c6a6b296375&a_bogus=d70RDqXjxNWVadFSYKr1yCB5PSRlrsWj9PTKSnVRtou8yhlcXClCmSeucPiD4%2FDJdYssie17DV%2FeYEEONbv05InpwmkfSph6gTVIVw0LZqqhYMvsEHbkCL0zFwsCW5TLlQn4iAX5U4Fo2LQ3LZnzAMFty%2FzxsOvZBHOSksRNt3WDIQbaEVOICym2EhtaQ-cvscy%3D",
+      "status": 200,
+      "type": "xhr",
+      "method": "GET",
+      "body": "{\"data\":{\"captcha\":\"\",\"desc_url\":\"\",\"description\":\"\",\"error_code\":0,\"extra\":\"\",\"scan_app_id\":0,\"status\":\"new\"},\"message\":\"success\"}"
+    }
+  ]
+}

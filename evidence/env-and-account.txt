@@ -1,0 +1,13 @@
+# E2E 环境与账号状态记录
+captured_at: 2026-12-14T03:10:00+08:00 (Asia/Shanghai)
+os: Linux (container), 无 TTY, CI=true
+repo: TRAE-Live (TRAE-Demo/TRAE-Live), commit 65e20d3, branch trae/agent-96475b25df7c786a
+app: trae-live-homepage v0.1.0 (Vite + React + TS, 纯静态)
+node: v22.23.4
+chrome: Google Chrome 157.0.8103.38 (/opt/google/chrome/chrome, headless=new)
+viewport: 1440x900
+local_preview: http://127.0.0.1:4173/
+build: `npm ci` 成功；`npm run build` 成功（tsc --noEmit + vite build，37 modules，dist 产出）
+network: npm registry HTTP 200；work.trae.cn 可访问；accounts.doubao.com 可达
+account: 无 TRAE 登录态。work.trae.cn 发起任务后被重定向至豆包/飞书 SSO；api.trae.cn GetUserInfo / GetUserToken 返回 HTTP 401；桌面 Chrome（CDP 9222, user-data-dir=/tmp/chrome-data）对 work.trae.cn / www.trae.cn 的 cookie 为空
+data_source: 飞书登记数据源《TRAE 社区用户反馈（直播演示版）》HTTP/2 404（volc-dcdn），本环境无法读取原帖 F-1001/1002/1007/1008/1009/1010 细节

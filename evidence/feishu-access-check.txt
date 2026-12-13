@@ -1,0 +1,19 @@
+# Evidence: 登记数据源可访问性检查
+time: 2026-12-14T03:09:45+08:00
+url: https://bytedance.larkoffice.com/base/QHBSbEtMZaV09LsjFSPcUGDcnyb
+--- curl -sSI ---
+HTTP/1.1 200 OK
+date: Sun, 13 Dec 2026 19:09:45 GMT
+
+HTTP/2 404 
+server: volc-dcdn
+content-type: text/plain
+content-length: 18
+date: Sun, 13 Dec 2026 19:09:45 GMT
+x-tt-logid: 202612140309458F9B548F7D5C749507CF
+x-lgw-arrived: 1
+x-request-id: 33de0566-ce43-4db0-8747-4a21201a052d
+request-id: 33de0566-ce43-4db0-8747-4a21201a052d
+via: p8-063-055.hehandan-cu59-bm.Creative
+x-request-ip: 101.126.17.35
+x-tt-trace-tag: id=5

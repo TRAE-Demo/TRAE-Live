@@ -1,0 +1,207 @@
+{
+  "capturedAt": "2026-12-13T19:06:26.133Z",
+  "timezone": "Asia/Shanghai",
+  "node": "v22.23.4",
+  "chrome": "Chrome/157.0.8103.38",
+  "viewport": "1440x900",
+  "nav": {
+    "requestedUrl": "http://127.0.0.1:4173/",
+    "status": 200,
+    "finalUrl": "http://127.0.0.1:4173/",
+    "redirected": 0
+  },
+  "consoleLogs": [],
+  "pageErrors": [],
+  "failedRequests": [],
+  "responses": [
+    {
+      "url": "http://127.0.0.1:4173/",
+      "status": 200,
+      "resourceType": "document",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:4173/assets/index-vEkP6ess.js",
+      "status": 200,
+      "resourceType": "script",
+      "method": "GET"
+    }
+  ],
+  "audit": {
+    "title": "TRAE - 你的 AI 开发工程师",
+    "location": "http://127.0.0.1:4173/",
+    "readyState": "complete",
+    "bodyTextLength": 1298,
+    "bodyTextHead": "双12限时优惠 立享 TRAE 会员权益\n升级权益\n产品\n企业版\n定价\n文档\n更新日志\n社区\nNew\n高校大赛\nHot\n登录\n下载中心\n新人福利\nMiniMax-M4 新人限时免费\n下载TRAE\nTRAE：你的 AI 开发工程师\n\n从需求拆解、方案生成到产物交付，帮你高效把任务推进到结果\n\n下载桌面端\n使用网页端\nTRAE，你的全链路 AI 开发平台\n\n全新 Agent 模式现已上线，双端融合，实现一个窗口统筹多项目、多 Agent，推动想法到代码、文档、设计的全链路交付，并可随时切换 IDE 模式精细修改与调试。\n\n下载 TRAE\n多项目并行，\n进度尽在掌握\n\n全新 Agent 模式现支持在一个窗口中统一管理多个项目，按任务分配 Agent 并行推进，实时查看执行进度与完成状态，你无需频繁切换项目和窗口，即可协调不同任务持续向前，让复杂开发始终清晰可控。\n\nTRAE 为你解锁\n全新可能\n[00]\n[01]\n[02]\n[03]\n多项目并行推进，掌控开发全局\n全场景提效，释放你的生产力潜能\n支持 AI Coding Agent ，流畅推动每一步开发\n开放智能体生态，一切围绕解决问题\n\nTRAE 可在统一窗口中聚合不同项目和任务，并根据目标调用多个 Agent 同步开展工作。项目进展、执行状态与阶段成果清晰呈现，帮助你减少来回切换和重复跟进，更从容地管理复杂开发任务。\n\nTRAE 覆盖从编码、调试到测试、重构、部署等多类开发任务，支持代码续写、文档生成、逻辑审查与结构优化等，适配多种日常开发场景，帮助开发者减少重复操作，专注核心创新。\n\nTRAE 内置的 SOLO 模式，配备专属 Coding Agent，可理解目标、规划任务并调度工具，独立推进各阶段开发工作。从自然语言输入到可执行产出，帮助你高效完成开发任务。\n\n可自动拆分复杂任务，带来流畅交付体验。也支持独立创建 Agent 并分享到市场，像插件一样灵活组合智能体，适配不同开发需求。\n\n隐私与安全\n\n我们始终致力于保护用户的隐私与数据安全，坚持“本地优先”和“最小化数据收集” 的原则。\n\n数据隐私保护\n\n代码文件默认保存在用户本地设备。为生成索引，文件可能会被临时上传以计算嵌入。处理完成后，所有明文数据将被删除。你也可以通过隐私模式或忽略功能来限制数据的使用。\n\n安全访问控制\n\n通过严格的访问权限管理和加密传输机制，防止未经授权的访问，降低安全风险。\n\n区域化部署\n\n用户数据与服务基础设施依据账号归属地进行存储与部署，并通过隔离机制满足当地数据法规的合规要求。\n\nTRAE\n先一步体验未来\n下载 TRAE\n服务条款\n用户协议\n隐私协议\n社区与文档\n开发者社区\n文档\n更新日志\n联系我们\n建议反馈\n企业咨询热线 400-034-7888\n企业采购咨询\n© 2025 北京春田知韵科技有限公司版权所有\n京公网安备11010802051168号\n京ICP备2023020373号-56\n北京春田知韵科技有限公司｜营业执照\n北京市西城区阜成门外大街31号4层408D\n回到顶部\n关注微信公众号\n下载 TRAE 移动端",
+    "counts": {
+      "pre": 0,
+      "code": 0,
+      "copyButtons": 0,
+      "inputs": 0,
+      "links": 27
+    },
+    "keywordHits": {
+      "复制": 0,
+      "代码块": 0,
+      "额度": 0,
+      "余额": 0,
+      "用量": 0,
+      "会话": 0,
+      "任务": 9,
+      "子任务": 0,
+      "切换": 3,
+      "quota": 0,
+      "Copy": 0
+    },
+    "buttons": [
+      {
+        "tag": "A",
+        "text": "双12限时优惠 立享 TRAE 会员权益 升级权益",
+        "href": "https://www.trae.cn/pricing"
+      },
+      {
+        "tag": "A",
+        "text": "",
+        "href": "https://www.trae.cn/"
+      },
+      {
+        "tag": "BUTTON",
+        "text": "产品",
+        "href": null
+      },
+      {
+        "tag": "A",
+        "text": "企业版",
+        "href": "https://www.trae.cn/enterprise"
+      },
+      {
+        "tag": "A",
+        "text": "定价",
+        "href": "https://www.trae.cn/pricing"
+      },
+      {
+        "tag": "A",
+        "text": "文档",
+        "href": "https://docs.trae.cn/"
+      },
+      {
+        "tag": "A",
+        "text": "更新日志",
+        "href": "https://www.trae.cn/changelog"
+      },
+      {
+        "tag": "A",
+        "text": "社区 New",
+        "href": "https://forum.trae.cn/"
+      },
+      {
+        "tag": "A",
+        "text": "高校大赛 Hot",
+        "href": "https://www.trae.cn/ai-creativity"
+      },
+      {
+        "tag": "A",
+        "text": "登录",
+        "href": "https://www.trae.cn/login"
+      },
+      {
+        "tag": "A",
+        "text": "下载中心",
+        "href": "https://www.trae.cn/download"
+      },
+      {
+        "tag": "A",
+        "text": "下载TRAE",
+        "href": "https://www.trae.cn/download"
+      },
+      {
+        "tag": "A",
+        "text": "下载桌面端",
+        "href": "https://www.trae.cn/download"
+      },
+      {
+        "tag": "A",
+        "text": "使用网页端",
+        "href": "https://www.trae.cn/ide"
+      },
+      {
+        "tag": "A",
+        "text": "下载 TRAE",
+        "href": "https://www.trae.cn/download"
+      },
+      {
+        "tag": "A",
+        "text": "下载 TRAE",
+        "href": "https://www.trae.cn/download"
+      },
+      {
+        "tag": "A",
+        "text": "",
+        "href": "https://www.trae.cn/"
+      },
+      {
+        "tag": "A",
+        "text": "服务条款",
+        "href": "https://www.trae.cn/terms"
+      },
+      {
+        "tag": "A",
+        "text": "用户协议",
+        "href": "https://www.trae.cn/terms"
+      },
+      {
+        "tag": "A",
+        "text": "隐私协议",
+        "href": "https://www.trae.cn/privacy"
+      },
+      {
+        "tag": "A",
+        "text": "社区与文档",
+        "href": "https://forum.trae.cn/"
+      },
+      {
+        "tag": "A",
+        "text": "开发者社区",
+        "href": "https://forum.trae.cn/"
+      },
+      {
+        "tag": "A",
+        "text": "文档",
+        "href": "https://docs.trae.cn/"
+      },
+      {
+        "tag": "A",
+        "text": "更新日志",
+        "href": "https://www.trae.cn/changelog"
+      },
+      {
+        "tag": "A",
+        "text": "联系我们",
+        "href": "mailto:feedback@trae.cn"
+      },
+      {
+        "tag": "A",
+        "text": "建议反馈",
+        "href": "mailto:feedback@trae.cn"
+      },
+      {
+        "tag": "A",
+        "text": "企业咨询热线 400-034-7888",
+        "href": "tel:4000347888"
+      },
+      {
+        "tag": "A",
+        "text": "企业采购咨询",
+        "href": "https://www.trae.cn/enterprise"
+      },
+      {
+        "tag": "BUTTON",
+        "text": "回到顶部",
+        "href": null
+      }
+    ],
+    "clipboardApi": true,
+    "lang": "zh-CN",
+    "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36"
+  }
+}
