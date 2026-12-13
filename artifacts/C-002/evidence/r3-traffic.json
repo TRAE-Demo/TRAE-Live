@@ -1,0 +1,354 @@
+{
+  "env": {
+    "browser": "Chrome/157 headless",
+    "emulation": "iPhone 390x844@3x",
+    "net": "3G 400ms/50KBps"
+  },
+  "load": {
+    "url": "https://work.trae.cn/",
+    "title": "TRAE - Ship Faster With TRAE（智能无限，协作无间）",
+    "htmlLen": 179518,
+    "rootChildren": 0,
+    "text": ""
+  },
+  "afterReload": {
+    "url": "https://work.trae.cn/",
+    "title": "TRAE - Ship Faster With TRAE（智能无限，协作无间）",
+    "htmlLen": 179518,
+    "rootChildren": 0,
+    "text": ""
+  },
+  "requests": [
+    {
+      "url": "https://work.trae.cn/",
+      "method": "GET",
+      "ts": -1797133637470
+    },
+    {
+      "url": "data:application/manifest+json,%7B%22name%22%3A%22TRAE%22%2C%22short_name%22%3A%22TRAE%22%2C%22description%22%3A%22Build%20With%20TRAE%22%2C%22start_url%22%3A%22%2F%22%2C%22display%22%3A%22standalone%22%2C%22background_color%22%3A%22%231a1b1d%22%2C%22theme_color%22%3A%22%231a1b1d%22%2C%22icons%22%3A%5B%7B%22src%22%3A%22%2Ficon-192.png%22%2C%22sizes%22%3A%22192x192%22%2C%22type%22%3A%22image%2Fpng%22%7D%2C%7B%22src%22%3A%22%2Ficon-512.png%22%2C%22sizes%22%3A%22512x512%22%2C%22type%22%3A%22image%2Fpng%22%7D%2C%7B%22src%22%3A%22%2Ficon-512.png%22%2C%22sizes%22%3A%22512x512%22%2C%22type%22%3A%22image%2Fpng%22%2C%22purpose%22%3A%22maskable%22%7D%5D%2C%22scope%22%3A%22%2F%22%7D",
+      "method": "GET",
+      "ts": -1797133636944
+    },
+    {
+      "url": "https://lf-cdn.marscode.cn/obj/marscode-bucket-cn/goofy_deploy_edenx/ide/trae-web-mono/static/js/lib-framer-motion.b482ccb2.js",
+      "method": "GET",
+      "ts": -1797133636033
+    },
+    {
+      "url": "https://lf-cdn.marscode.cn/obj/marscode-bucket-cn/goofy_deploy_edenx/ide/trae-web-mono/static/js/lib-polyfill.1321de80.js",
+      "method": "GET",
+      "ts": -1797133636032
+    },
+    {
+      "url": "https://lf-cdn.marscode.cn/obj/marscode-bucket-cn/goofy_deploy_edenx/ide/trae-web-mono/static/js/lib-axios.5868f2e0.js",
+      "method": "GET",
+      "ts": -1797133636032
+    },
+    {
+      "url": "https://lf-cdn.marscode.cn/obj/marscode-bucket-cn/goofy_deploy_edenx/ide/trae-web-mono/static/js/lib-react.4f49625a.js",
+      "method": "GET",
+      "ts": -1797133636032
+    },
+    {
+      "url": "https://lf-cdn.marscode.cn/obj/marscode-bucket-cn/goofy_deploy_edenx/ide/trae-web-mono/static/js/argus-builder-strategy.db880193.js",
+      "method": "GET",
+      "ts": -1797133636032
+    },
+    {
+      "url": "https://lf-cdn.marscode.cn/obj/marscode-bucket-cn/goofy_deploy_edenx/ide/trae-web-mono/static/js/lib-router.bb439c58.js",
+      "method": "GET",
+      "ts": -1797133636032
+    },
+    {
+      "url": "https://lf-cdn.marscode.cn/obj/marscode-bucket-cn/goofy_deploy_edenx/ide/trae-web-mono/static/js/4203.8917fa69.js",
+      "method": "GET",
+      "ts": -1797133636032
+    },
+    {
+      "url": "https://lf-cdn.marscode.cn/obj/marscode-bucket-cn/goofy_deploy_edenx/ide/trae-web-mono/static/js/6008.bfce1edf.js",
+      "method": "GET",
+      "ts": -1797133636032
+    },
+    {
+      "url": "https://lf-cdn.marscode.cn/obj/marscode-bucket-cn/goofy_deploy_edenx/ide/trae-web-mono/static/js/5852.fb82f1ab.js",
+      "method": "GET",
+      "ts": -1797133636032
+    },
+    {
+      "url": "https://lf-cdn.marscode.cn/obj/marscode-bucket-cn/goofy_deploy_edenx/ide/trae-web-mono/static/js/5922.cd6bd5ca.js",
+      "method": "GET",
+      "ts": -1797133636032
+    },
+    {
+      "url": "https://lf-cdn.marscode.cn/obj/marscode-bucket-cn/goofy_deploy_edenx/ide/trae-web-mono/static/js/1769.451e82f0.js",
+      "method": "GET",
+      "ts": -1797133636032
+    },
+    {
+      "url": "https://lf-cdn.marscode.cn/obj/marscode-bucket-cn/goofy_deploy_edenx/ide/trae-web-mono/static/js/main.c4d9e0e2.js",
+      "method": "GET",
+      "ts": -1797133636032
+    },
+    {
+      "url": "https://lf-cdn.marscode.cn/obj/marscode-bucket-cn/goofy_deploy_edenx/ide/trae-web-mono/static/css/5852.b503f741.css",
+      "method": "GET",
+      "ts": -1797133636032
+    },
+    {
+      "url": "https://lf-cdn.marscode.cn/obj/marscode-bucket-cn/goofy_deploy_edenx/ide/trae-web-mono/static/css/5922.f7791307.css",
+      "method": "GET",
+      "ts": -1797133636032
+    },
+    {
+      "url": "https://lf-cdn.marscode.cn/obj/marscode-bucket-cn/goofy_deploy_edenx/ide/trae-web-mono/static/css/main.0493c9a5.css",
+      "method": "GET",
+      "ts": -1797133636032
+    },
+    {
+      "url": "https://work.trae.cn/",
+      "method": "GET",
+      "ts": -1797133594484
+    },
+    {
+      "url": "data:application/manifest+json,%7B%22name%22%3A%22TRAE%22%2C%22short_name%22%3A%22TRAE%22%2C%22description%22%3A%22Build%20With%20TRAE%22%2C%22start_url%22%3A%22%2F%22%2C%22display%22%3A%22standalone%22%2C%22background_color%22%3A%22%231a1b1d%22%2C%22theme_color%22%3A%22%231a1b1d%22%2C%22icons%22%3A%5B%7B%22src%22%3A%22%2Ficon-192.png%22%2C%22sizes%22%3A%22192x192%22%2C%22type%22%3A%22image%2Fpng%22%7D%2C%7B%22src%22%3A%22%2Ficon-512.png%22%2C%22sizes%22%3A%22512x512%22%2C%22type%22%3A%22image%2Fpng%22%7D%2C%7B%22src%22%3A%22%2Ficon-512.png%22%2C%22sizes%22%3A%22512x512%22%2C%22type%22%3A%22image%2Fpng%22%2C%22purpose%22%3A%22maskable%22%7D%5D%2C%22scope%22%3A%22%2F%22%7D",
+      "method": "GET",
+      "ts": -1797133593879
+    },
+    {
+      "url": "https://lf-cdn.marscode.cn/obj/marscode-bucket-cn/goofy_deploy_edenx/ide/trae-web-mono/static/js/lib-framer-motion.b482ccb2.js",
+      "method": "GET",
+      "ts": -1797133592941
+    },
+    {
+      "url": "https://lf-cdn.marscode.cn/obj/marscode-bucket-cn/goofy_deploy_edenx/ide/trae-web-mono/static/js/lib-polyfill.1321de80.js",
+      "method": "GET",
+      "ts": -1797133592941
+    },
+    {
+      "url": "https://lf-cdn.marscode.cn/obj/marscode-bucket-cn/goofy_deploy_edenx/ide/trae-web-mono/static/js/lib-axios.5868f2e0.js",
+      "method": "GET",
+      "ts": -1797133592940
+    },
+    {
+      "url": "https://lf-cdn.marscode.cn/obj/marscode-bucket-cn/goofy_deploy_edenx/ide/trae-web-mono/static/js/lib-react.4f49625a.js",
+      "method": "GET",
+      "ts": -1797133592940
+    },
+    {
+      "url": "https://lf-cdn.marscode.cn/obj/marscode-bucket-cn/goofy_deploy_edenx/ide/trae-web-mono/static/js/argus-builder-strategy.db880193.js",
+      "method": "GET",
+      "ts": -1797133592940
+    },
+    {
+      "url": "https://lf-cdn.marscode.cn/obj/marscode-bucket-cn/goofy_deploy_edenx/ide/trae-web-mono/static/js/lib-router.bb439c58.js",
+      "method": "GET",
+      "ts": -1797133592940
+    },
+    {
+      "url": "https://lf-cdn.marscode.cn/obj/marscode-bucket-cn/goofy_deploy_edenx/ide/trae-web-mono/static/js/4203.8917fa69.js",
+      "method": "GET",
+      "ts": -1797133592940
+    },
+    {
+      "url": "https://lf-cdn.marscode.cn/obj/marscode-bucket-cn/goofy_deploy_edenx/ide/trae-web-mono/static/js/6008.bfce1edf.js",
+      "method": "GET",
+      "ts": -1797133592940
+    },
+    {
+      "url": "https://lf-cdn.marscode.cn/obj/marscode-bucket-cn/goofy_deploy_edenx/ide/trae-web-mono/static/js/5852.fb82f1ab.js",
+      "method": "GET",
+      "ts": -1797133592939
+    },
+    {
+      "url": "https://lf-cdn.marscode.cn/obj/marscode-bucket-cn/goofy_deploy_edenx/ide/trae-web-mono/static/js/5922.cd6bd5ca.js",
+      "method": "GET",
+      "ts": -1797133592939
+    },
+    {
+      "url": "https://lf-cdn.marscode.cn/obj/marscode-bucket-cn/goofy_deploy_edenx/ide/trae-web-mono/static/js/1769.451e82f0.js",
+      "method": "GET",
+      "ts": -1797133592939
+    },
+    {
+      "url": "https://lf-cdn.marscode.cn/obj/marscode-bucket-cn/goofy_deploy_edenx/ide/trae-web-mono/static/js/main.c4d9e0e2.js",
+      "method": "GET",
+      "ts": -1797133592939
+    },
+    {
+      "url": "https://lf-cdn.marscode.cn/obj/marscode-bucket-cn/goofy_deploy_edenx/ide/trae-web-mono/static/css/5852.b503f741.css",
+      "method": "GET",
+      "ts": -1797133592939
+    },
+    {
+      "url": "https://lf-cdn.marscode.cn/obj/marscode-bucket-cn/goofy_deploy_edenx/ide/trae-web-mono/static/css/5922.f7791307.css",
+      "method": "GET",
+      "ts": -1797133592939
+    },
+    {
+      "url": "https://lf-cdn.marscode.cn/obj/marscode-bucket-cn/goofy_deploy_edenx/ide/trae-web-mono/static/css/main.0493c9a5.css",
+      "method": "GET",
+      "ts": -1797133592939
+    }
+  ],
+  "responses": [
+    {
+      "url": "https://work.trae.cn/",
+      "status": 200,
+      "mime": "text/html",
+      "ts": -1797133637004
+    },
+    {
+      "url": "data:application/manifest+json,%7B%22name%22%3A%22TRAE%22%2C%22short_name%22%3A%22TRAE%22%2C%22description%22%3A%22Build%20With%20TRAE%22%2C%22start_url%22%3A%22%2F%22%2C%22display%22%3A%22standalone%22%2C%22background_color%22%3A%22%231a1b1d%22%2C%22theme_color%22%3A%22%231a1b1d%22%2C%22icons%22%3A%5B%7B%22src%22%3A%22%2Ficon-192.png%22%2C%22sizes%22%3A%22192x192%22%2C%22type%22%3A%22image%2Fpng%22%7D%2C%7B%22src%22%3A%22%2Ficon-512.png%22%2C%22sizes%22%3A%22512x512%22%2C%22type%22%3A%22image%2Fpng%22%7D%2C%7B%22src%22%3A%22%2Ficon-512.png%22%2C%22sizes%22%3A%22512x512%22%2C%22type%22%3A%22image%2Fpng%22%2C%22purpose%22%3A%22maskable%22%7D%5D%2C%22scope%22%3A%22%2F%22%7D",
+      "status": 200,
+      "mime": "application/manifest+json",
+      "ts": -1797133636944
+    },
+    {
+      "url": "https://lf-cdn.marscode.cn/obj/marscode-bucket-cn/goofy_deploy_edenx/ide/trae-web-mono/static/css/5852.b503f741.css",
+      "status": 200,
+      "mime": "text/css",
+      "ts": -1797133635597
+    },
+    {
+      "url": "https://lf-cdn.marscode.cn/obj/marscode-bucket-cn/goofy_deploy_edenx/ide/trae-web-mono/static/css/main.0493c9a5.css",
+      "status": 200,
+      "mime": "text/css",
+      "ts": -1797133635568
+    },
+    {
+      "url": "https://lf-cdn.marscode.cn/obj/marscode-bucket-cn/goofy_deploy_edenx/ide/trae-web-mono/static/css/5922.f7791307.css",
+      "status": 200,
+      "mime": "text/css",
+      "ts": -1797133635480
+    },
+    {
+      "url": "https://lf-cdn.marscode.cn/obj/marscode-bucket-cn/goofy_deploy_edenx/ide/trae-web-mono/static/js/lib-axios.5868f2e0.js",
+      "status": 200,
+      "mime": "application/javascript",
+      "ts": -1797133632550
+    },
+    {
+      "url": "https://lf-cdn.marscode.cn/obj/marscode-bucket-cn/goofy_deploy_edenx/ide/trae-web-mono/static/js/argus-builder-strategy.db880193.js",
+      "status": 200,
+      "mime": "application/javascript",
+      "ts": -1797133629914
+    },
+    {
+      "url": "https://lf-cdn.marscode.cn/obj/marscode-bucket-cn/goofy_deploy_edenx/ide/trae-web-mono/static/js/lib-framer-motion.b482ccb2.js",
+      "status": 200,
+      "mime": "application/javascript",
+      "ts": -1797133628858
+    },
+    {
+      "url": "https://lf-cdn.marscode.cn/obj/marscode-bucket-cn/goofy_deploy_edenx/ide/trae-web-mono/static/js/1769.451e82f0.js",
+      "status": 200,
+      "mime": "application/javascript",
+      "ts": -1797133627512
+    },
+    {
+      "url": "https://lf-cdn.marscode.cn/obj/marscode-bucket-cn/goofy_deploy_edenx/ide/trae-web-mono/static/js/lib-router.bb439c58.js",
+      "status": 200,
+      "mime": "application/javascript",
+      "ts": -1797133625725
+    },
+    {
+      "url": "https://lf-cdn.marscode.cn/obj/marscode-bucket-cn/goofy_deploy_edenx/ide/trae-web-mono/static/js/lib-polyfill.1321de80.js",
+      "status": 200,
+      "mime": "application/javascript",
+      "ts": -1797133624874
+    },
+    {
+      "url": "https://lf-cdn.marscode.cn/obj/marscode-bucket-cn/goofy_deploy_edenx/ide/trae-web-mono/static/js/6008.bfce1edf.js",
+      "status": 200,
+      "mime": "application/javascript",
+      "ts": -1797133623733
+    },
+    {
+      "url": "https://lf-cdn.marscode.cn/obj/marscode-bucket-cn/goofy_deploy_edenx/ide/trae-web-mono/static/js/lib-react.4f49625a.js",
+      "status": 200,
+      "mime": "application/javascript",
+      "ts": -1797133617580
+    },
+    {
+      "url": "https://work.trae.cn/",
+      "status": 200,
+      "mime": "text/html",
+      "ts": -1797133593938
+    },
+    {
+      "url": "data:application/manifest+json,%7B%22name%22%3A%22TRAE%22%2C%22short_name%22%3A%22TRAE%22%2C%22description%22%3A%22Build%20With%20TRAE%22%2C%22start_url%22%3A%22%2F%22%2C%22display%22%3A%22standalone%22%2C%22background_color%22%3A%22%231a1b1d%22%2C%22theme_color%22%3A%22%231a1b1d%22%2C%22icons%22%3A%5B%7B%22src%22%3A%22%2Ficon-192.png%22%2C%22sizes%22%3A%22192x192%22%2C%22type%22%3A%22image%2Fpng%22%7D%2C%7B%22src%22%3A%22%2Ficon-512.png%22%2C%22sizes%22%3A%22512x512%22%2C%22type%22%3A%22image%2Fpng%22%7D%2C%7B%22src%22%3A%22%2Ficon-512.png%22%2C%22sizes%22%3A%22512x512%22%2C%22type%22%3A%22image%2Fpng%22%2C%22purpose%22%3A%22maskable%22%7D%5D%2C%22scope%22%3A%22%2F%22%7D",
+      "status": 200,
+      "mime": "application/manifest+json",
+      "ts": -1797133593879
+    },
+    {
+      "url": "https://lf-cdn.marscode.cn/obj/marscode-bucket-cn/goofy_deploy_edenx/ide/trae-web-mono/static/js/lib-framer-motion.b482ccb2.js",
+      "status": 200,
+      "mime": "application/javascript",
+      "ts": -1797133592941
+    },
+    {
+      "url": "https://lf-cdn.marscode.cn/obj/marscode-bucket-cn/goofy_deploy_edenx/ide/trae-web-mono/static/js/lib-polyfill.1321de80.js",
+      "status": 200,
+      "mime": "application/javascript",
+      "ts": -1797133592940
+    },
+    {
+      "url": "https://lf-cdn.marscode.cn/obj/marscode-bucket-cn/goofy_deploy_edenx/ide/trae-web-mono/static/js/lib-axios.5868f2e0.js",
+      "status": 200,
+      "mime": "application/javascript",
+      "ts": -1797133592940
+    },
+    {
+      "url": "https://lf-cdn.marscode.cn/obj/marscode-bucket-cn/goofy_deploy_edenx/ide/trae-web-mono/static/js/lib-react.4f49625a.js",
+      "status": 200,
+      "mime": "application/javascript",
+      "ts": -1797133592940
+    },
+    {
+      "url": "https://lf-cdn.marscode.cn/obj/marscode-bucket-cn/goofy_deploy_edenx/ide/trae-web-mono/static/js/argus-builder-strategy.db880193.js",
+      "status": 200,
+      "mime": "application/javascript",
+      "ts": -1797133592940
+    },
+    {
+      "url": "https://lf-cdn.marscode.cn/obj/marscode-bucket-cn/goofy_deploy_edenx/ide/trae-web-mono/static/js/lib-router.bb439c58.js",
+      "status": 200,
+      "mime": "application/javascript",
+      "ts": -1797133592940
+    },
+    {
+      "url": "https://lf-cdn.marscode.cn/obj/marscode-bucket-cn/goofy_deploy_edenx/ide/trae-web-mono/static/js/6008.bfce1edf.js",
+      "status": 200,
+      "mime": "application/javascript",
+      "ts": -1797133592940
+    },
+    {
+      "url": "https://lf-cdn.marscode.cn/obj/marscode-bucket-cn/goofy_deploy_edenx/ide/trae-web-mono/static/js/1769.451e82f0.js",
+      "status": 200,
+      "mime": "application/javascript",
+      "ts": -1797133592939
+    },
+    {
+      "url": "https://lf-cdn.marscode.cn/obj/marscode-bucket-cn/goofy_deploy_edenx/ide/trae-web-mono/static/css/5852.b503f741.css",
+      "status": 200,
+      "mime": "text/css",
+      "ts": -1797133592939
+    },
+    {
+      "url": "https://lf-cdn.marscode.cn/obj/marscode-bucket-cn/goofy_deploy_edenx/ide/trae-web-mono/static/css/5922.f7791307.css",
+      "status": 200,
+      "mime": "text/css",
+      "ts": -1797133592939
+    },
+    {
+      "url": "https://lf-cdn.marscode.cn/obj/marscode-bucket-cn/goofy_deploy_edenx/ide/trae-web-mono/static/css/main.0493c9a5.css",
+      "status": 200,
+      "mime": "text/css",
+      "ts": -1797133592939
+    }
+  ],
+  "failures": [],
+  "exceptions": [],
+  "console": []
+}

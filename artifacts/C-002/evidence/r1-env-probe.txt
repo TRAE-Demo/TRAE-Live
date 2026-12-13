@@ -1,0 +1,9 @@
+# C-002 R1 环境探针（iOS 真机链路） 2026-12-14T03:09:10+08:00 host=team-5-hvjfk os=Linux 6.18.5
+xcrun            NOT_FOUND
+idevice_id       NOT_FOUND
+idevicesyslog    NOT_FOUND
+ideviceinfo      NOT_FOUND
+idevicedebug     NOT_FOUND
+instruments      NOT_FOUND
+-- macOS 依赖: os=Linux --
+-- USB 设备: 0 个条目 / lsusb=NOT_FOUND --

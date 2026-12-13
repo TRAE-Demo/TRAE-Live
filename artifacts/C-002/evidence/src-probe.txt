@@ -1,0 +1,4 @@
+# C-002 原帖数据源访问探针（只读登记源 QHBSbEtMZaV09LsjFSPcUGDcnyb） 2026-12-14T03:09:13+08:00
+http=200 final_url=https://accounts.feishu.cn/accounts/page/login?app_id=2&no_trap=1&query_scope=all&redirect_uri=https%3A%2F%2Faccounts.feishu.cn%2Faccounts%2Fweb%2Fdual_domain%2Fsave_cookie%3Fdual_domain_token%3D5812e536-b920-4162-94df-b8b604a73305-0220261214030913z08eu_ncc33a%26redirect_uri%3Dhttps%253A%252F%252Fbytedance.larkoffice.com%252Fbase%252FQHBSbEtMZaV09LsjFSPcUGDcnyb%253Flogin_redirect_times%253D1&tenant_hint=bytedance
+落点标题: <title></title>
+判定: 302→accounts.feishu.cn 登录页（企业租户 bytedance），未登录无法读取 F-1005/F-1006 原帖字段

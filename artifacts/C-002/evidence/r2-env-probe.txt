@@ -1,0 +1,9 @@
+# C-002 R2 环境探针（Android/模拟器替代链路） 2026-12-14T03:09:10+08:00
+adb                    NOT_FOUND
+emulator               NOT_FOUND
+avdmanager             NOT_FOUND
+qemu-system-x86_64     NOT_FOUND
+sdkmanager             NOT_FOUND
+-- /dev/kvm: ls: cannot access '/dev/kvm': 没有那个文件或目录 --
+-- 网络整形能力(tc/netem 需 NET_ADMIN): tc=NOT_FOUND CapEff=0000000000000000 --
+-- 仓库客户端代码检索: (仅命中 css 字体名，无会话列表实现) --
